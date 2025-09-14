@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_dd81f7fc9a5b27656cddb9224ba4c33f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_dd81f7fc9a5b27656cddb9224ba4c33f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_dd81f7fc9a5b27656cddb9224ba4c33f = L.map(
+                "map_dd81f7fc9a5b27656cddb9224ba4c33f",
+                {
+                    center: [31.85345652173913, -110.6401695652174],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_19da0516d6771a571e7f23178743035f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_19da0516d6771a571e7f23178743035f.addTo(map_dd81f7fc9a5b27656cddb9224ba4c33f);
+        
+    
+            var marker_cluster_87705a17456d70ad4df97a9b68ff8e0e = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_cfc1d1b07a21b212f08d7b8ebf6a3420 = L.marker(
+                [33.9456, -118.2803],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_61192e13c0faf10af8f9b1c996cbdaaf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_363bbb175f3af56c7be1ce1dc3f06005 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82f693e680829d4bd11f9a14b904f558 = $(`<div id="html_82f693e680829d4bd11f9a14b904f558" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-01-16 20:00:00<br>             Location: GRAND, Southeast             </div>`)[0];
+                popup_363bbb175f3af56c7be1ce1dc3f06005.setContent(html_82f693e680829d4bd11f9a14b904f558);
+            
+        
+
+        marker_cfc1d1b07a21b212f08d7b8ebf6a3420.bindPopup(popup_363bbb175f3af56c7be1ce1dc3f06005)
+        ;
+
+        
+    
+    
+                marker_cfc1d1b07a21b212f08d7b8ebf6a3420.setIcon(icon_61192e13c0faf10af8f9b1c996cbdaaf);
+            
+    
+            var marker_ea4db728d5aa9521a9a8e9ff4e89ba3f = L.marker(
+                [34.037, -118.3592],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_287706a121455888dd2bd1286ad816f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2ad3c1449661525b56dad74d4f7b37df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c15aa1e6585755e6b746b78f0e7c77c5 = $(`<div id="html_c15aa1e6585755e6b746b78f0e7c77c5" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-01-22 15:40:00<br>             Location: 1500 W  MLK                          BL, Wilshire             </div>`)[0];
+                popup_2ad3c1449661525b56dad74d4f7b37df.setContent(html_c15aa1e6585755e6b746b78f0e7c77c5);
+            
+        
+
+        marker_ea4db728d5aa9521a9a8e9ff4e89ba3f.bindPopup(popup_2ad3c1449661525b56dad74d4f7b37df)
+        ;
+
+        
+    
+    
+                marker_ea4db728d5aa9521a9a8e9ff4e89ba3f.setIcon(icon_287706a121455888dd2bd1286ad816f6);
+            
+    
+            var marker_f842250cc855e0b692e8f658b2c3fcec = L.marker(
+                [34.0164, -118.2851],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_815ceeb9a2ea5ce212f07d04a44c2fc9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83bf03e6335d0e354703b6192af3dbfe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbee27c8b2453a22265d07758ce53b21 = $(`<div id="html_dbee27c8b2453a22265d07758ce53b21" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-02-13 10:05:00<br>             Location: 700    STATE                        DR, Southwest             </div>`)[0];
+                popup_83bf03e6335d0e354703b6192af3dbfe.setContent(html_dbee27c8b2453a22265d07758ce53b21);
+            
+        
+
+        marker_f842250cc855e0b692e8f658b2c3fcec.bindPopup(popup_83bf03e6335d0e354703b6192af3dbfe)
+        ;
+
+        
+    
+    
+                marker_f842250cc855e0b692e8f658b2c3fcec.setIcon(icon_815ceeb9a2ea5ce212f07d04a44c2fc9);
+            
+    
+            var marker_53ff1d3a83ef400d781d1350dbc65823 = L.marker(
+                [33.9782, -118.2827],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_5afca5c60269f6b4dea72ef611a331bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_516b9047282c329b29a67bd9be33a0c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03f5fc7d9d085ebb5e9d3aceba0dfbb0 = $(`<div id="html_03f5fc7d9d085ebb5e9d3aceba0dfbb0" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-03-06 17:40:00<br>             Location: 68TH                         ST, 77th Street             </div>`)[0];
+                popup_516b9047282c329b29a67bd9be33a0c1.setContent(html_03f5fc7d9d085ebb5e9d3aceba0dfbb0);
+            
+        
+
+        marker_53ff1d3a83ef400d781d1350dbc65823.bindPopup(popup_516b9047282c329b29a67bd9be33a0c1)
+        ;
+
+        
+    
+    
+                marker_53ff1d3a83ef400d781d1350dbc65823.setIcon(icon_5afca5c60269f6b4dea72ef611a331bf);
+            
+    
+            var marker_e43a6057798be52fbb6b055deb7add9f = L.marker(
+                [34.167, -118.3759],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_859a069bf2d09a9997b01b0396a82a2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ab0be936dcc0c34f1e872469fd8876d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e9e7339251e34dfb9d8064a7b99f3f3 = $(`<div id="html_5e9e7339251e34dfb9d8064a7b99f3f3" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-03-10 14:30:00<br>             Location: 5300    LANKERSHIM                   BL, N Hollywood             </div>`)[0];
+                popup_ab0be936dcc0c34f1e872469fd8876d5.setContent(html_5e9e7339251e34dfb9d8064a7b99f3f3);
+            
+        
+
+        marker_e43a6057798be52fbb6b055deb7add9f.bindPopup(popup_ab0be936dcc0c34f1e872469fd8876d5)
+        ;
+
+        
+    
+    
+                marker_e43a6057798be52fbb6b055deb7add9f.setIcon(icon_859a069bf2d09a9997b01b0396a82a2a);
+            
+    
+            var marker_c49898e811f22eda30d419a2d283afc4 = L.marker(
+                [33.9601, -118.2827],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_2ea8b95a67e7b03e75f1eef2a755d702 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d4251bb6a52e905bbf4dfc4ec5dfa42e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57191870f3e693b967256d2b8e07d452 = $(`<div id="html_57191870f3e693b967256d2b8e07d452" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-04-03 13:00:00<br>             Location: FIGUEROA, 77th Street             </div>`)[0];
+                popup_d4251bb6a52e905bbf4dfc4ec5dfa42e.setContent(html_57191870f3e693b967256d2b8e07d452);
+            
+        
+
+        marker_c49898e811f22eda30d419a2d283afc4.bindPopup(popup_d4251bb6a52e905bbf4dfc4ec5dfa42e)
+        ;
+
+        
+    
+    
+                marker_c49898e811f22eda30d419a2d283afc4.setIcon(icon_2ea8b95a67e7b03e75f1eef2a755d702);
+            
+    
+            var marker_6634402c3d6ff546a5f0cd48fab23f27 = L.marker(
+                [0.0, 0.0],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_9d9aa47adfd32f0482d9761496e13f62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8fffd6f51d58528b6901bcedf3f37ec5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ee12752960ea8cf9fd2db5e1504eebc = $(`<div id="html_7ee12752960ea8cf9fd2db5e1504eebc" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-04-26 20:00:00<br>             Location: SEPULVEDA                    BL, Van Nuys             </div>`)[0];
+                popup_8fffd6f51d58528b6901bcedf3f37ec5.setContent(html_7ee12752960ea8cf9fd2db5e1504eebc);
+            
+        
+
+        marker_6634402c3d6ff546a5f0cd48fab23f27.bindPopup(popup_8fffd6f51d58528b6901bcedf3f37ec5)
+        ;
+
+        
+    
+    
+                marker_6634402c3d6ff546a5f0cd48fab23f27.setIcon(icon_9d9aa47adfd32f0482d9761496e13f62);
+            
+    
+            var marker_10484617c47f0ab89fc92b10edae00b8 = L.marker(
+                [34.1016, -118.3401],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_419457ec6fe746736ed81f40266447c5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b37cf59016f2c848b9141eda2152350d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b3c30871a006665cd140b36ab441c21 = $(`<div id="html_8b3c30871a006665cd140b36ab441c21" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-04-30 21:05:00<br>             Location: 6900    HOLLYWOOD, Hollywood             </div>`)[0];
+                popup_b37cf59016f2c848b9141eda2152350d.setContent(html_8b3c30871a006665cd140b36ab441c21);
+            
+        
+
+        marker_10484617c47f0ab89fc92b10edae00b8.bindPopup(popup_b37cf59016f2c848b9141eda2152350d)
+        ;
+
+        
+    
+    
+                marker_10484617c47f0ab89fc92b10edae00b8.setIcon(icon_419457ec6fe746736ed81f40266447c5);
+            
+    
+            var marker_b9aff58ec96696242c1dda817c9f5d11 = L.marker(
+                [34.1016, -118.3401],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_c37e9c6ef902acb9b0cc590ebb3a385e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1783f563fde652184e91f63d69bdc43a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bbe5b776f7d5fb8579dd1c735a775504 = $(`<div id="html_bbe5b776f7d5fb8579dd1c735a775504" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-04-30 21:05:00<br>             Location: 6900    HOLLYWOOD, Hollywood             </div>`)[0];
+                popup_1783f563fde652184e91f63d69bdc43a.setContent(html_bbe5b776f7d5fb8579dd1c735a775504);
+            
+        
+
+        marker_b9aff58ec96696242c1dda817c9f5d11.bindPopup(popup_1783f563fde652184e91f63d69bdc43a)
+        ;
+
+        
+    
+    
+                marker_b9aff58ec96696242c1dda817c9f5d11.setIcon(icon_c37e9c6ef902acb9b0cc590ebb3a385e);
+            
+    
+            var marker_b6de4fbadb4da0df8054be94cd369c42 = L.marker(
+                [34.1016, -118.3401],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_0ab577509eb0ee2f86397f4d2816078a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a7d0f02920768ed57955ba2a095d7864 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_817a2bd2aa8b553fa72969f64ffc64c0 = $(`<div id="html_817a2bd2aa8b553fa72969f64ffc64c0" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-04-30 21:05:00<br>             Location: 6900    HOLLYWOOD, Hollywood             </div>`)[0];
+                popup_a7d0f02920768ed57955ba2a095d7864.setContent(html_817a2bd2aa8b553fa72969f64ffc64c0);
+            
+        
+
+        marker_b6de4fbadb4da0df8054be94cd369c42.bindPopup(popup_a7d0f02920768ed57955ba2a095d7864)
+        ;
+
+        
+    
+    
+                marker_b6de4fbadb4da0df8054be94cd369c42.setIcon(icon_0ab577509eb0ee2f86397f4d2816078a);
+            
+    
+            var marker_345a786b2e55aaf143dd6a2a75d8f056 = L.marker(
+                [34.0554, -118.239],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_7092c6c822a55ba5efcf210926089e1a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_59aa106bf863341cc68fa4080d26171e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd579834a362f96f74d767137dd2b92d = $(`<div id="html_dd579834a362f96f74d767137dd2b92d" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-05-01 13:56:00<br>             Location: LOS ANGELES                  ST, Central             </div>`)[0];
+                popup_59aa106bf863341cc68fa4080d26171e.setContent(html_dd579834a362f96f74d767137dd2b92d);
+            
+        
+
+        marker_345a786b2e55aaf143dd6a2a75d8f056.bindPopup(popup_59aa106bf863341cc68fa4080d26171e)
+        ;
+
+        
+    
+    
+                marker_345a786b2e55aaf143dd6a2a75d8f056.setIcon(icon_7092c6c822a55ba5efcf210926089e1a);
+            
+    
+            var marker_50e1dd20cfaa7ef50f35e6b8e13623c0 = L.marker(
+                [33.9869, -118.4736],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_2552c90afcab18a2e32be982539c2040 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5f84652aaf771e90e8a3fcd631d201c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ede3b4a1003381f5f86da0aa9b222c7f = $(`<div id="html_ede3b4a1003381f5f86da0aa9b222c7f" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-05-14 20:55:00<br>             Location: OCEAN FRONT WALK, Pacific             </div>`)[0];
+                popup_c5f84652aaf771e90e8a3fcd631d201c.setContent(html_ede3b4a1003381f5f86da0aa9b222c7f);
+            
+        
+
+        marker_50e1dd20cfaa7ef50f35e6b8e13623c0.bindPopup(popup_c5f84652aaf771e90e8a3fcd631d201c)
+        ;
+
+        
+    
+    
+                marker_50e1dd20cfaa7ef50f35e6b8e13623c0.setIcon(icon_2552c90afcab18a2e32be982539c2040);
+            
+    
+            var marker_042d4501751d8415488774d8d4b55d93 = L.marker(
+                [34.0609, -118.2052],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_797360fbef1db68f800b59217b044f23 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_809e1cc344cb590312365978ae0b7fa3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a423b24ae616034fdba6965e355accd2 = $(`<div id="html_a423b24ae616034fdba6965e355accd2" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-05-15 19:25:00<br>             Location: 2000    MARENGO                      ST, Hollenbeck             </div>`)[0];
+                popup_809e1cc344cb590312365978ae0b7fa3.setContent(html_a423b24ae616034fdba6965e355accd2);
+            
+        
+
+        marker_042d4501751d8415488774d8d4b55d93.bindPopup(popup_809e1cc344cb590312365978ae0b7fa3)
+        ;
+
+        
+    
+    
+                marker_042d4501751d8415488774d8d4b55d93.setIcon(icon_797360fbef1db68f800b59217b044f23);
+            
+    
+            var marker_c693c307c2f282d81adb42097dbddd91 = L.marker(
+                [34.0615, -118.2412],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_51f0b2a52d3140a8d3f21c5ab0a11a0a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc223998b242c18569b72d78af819722 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_236c3398a8285d40a08e784f5bb495f9 = $(`<div id="html_236c3398a8285d40a08e784f5bb495f9" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-07-24 08:00:00<br>             Location: CEASAR CHAVE                 AV, Central             </div>`)[0];
+                popup_dc223998b242c18569b72d78af819722.setContent(html_236c3398a8285d40a08e784f5bb495f9);
+            
+        
+
+        marker_c693c307c2f282d81adb42097dbddd91.bindPopup(popup_dc223998b242c18569b72d78af819722)
+        ;
+
+        
+    
+    
+                marker_c693c307c2f282d81adb42097dbddd91.setIcon(icon_51f0b2a52d3140a8d3f21c5ab0a11a0a);
+            
+    
+            var marker_73477224aa3951289fbb22099aef1471 = L.marker(
+                [34.1703, -118.4662],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_6caee093c101d361e9fc5197c4d12ddf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f919b070525b67a9495cc318062fafb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a78a03a67d16160a16fcd20292aadf42 = $(`<div id="html_a78a03a67d16160a16fcd20292aadf42" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-08-02 19:30:00<br>             Location: 05500 N  SEPULVEDA                    BL, Van Nuys             </div>`)[0];
+                popup_3f919b070525b67a9495cc318062fafb.setContent(html_a78a03a67d16160a16fcd20292aadf42);
+            
+        
+
+        marker_73477224aa3951289fbb22099aef1471.bindPopup(popup_3f919b070525b67a9495cc318062fafb)
+        ;
+
+        
+    
+    
+                marker_73477224aa3951289fbb22099aef1471.setIcon(icon_6caee093c101d361e9fc5197c4d12ddf);
+            
+    
+            var marker_fd2d7d3e3668b18e9aad34f597f7a8c4 = L.marker(
+                [34.2357, -118.4938],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_f05fc77fef8e9455c7c53837f59c6def = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd4d358924e4879374cc9e76c4401f3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5f75c2ad7dd5a3202266fc0b8e0d49f9 = $(`<div id="html_5f75c2ad7dd5a3202266fc0b8e0d49f9" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-11-19 15:45:00<br>             Location: 16600    NORDHOFF                     ST, Devonshire             </div>`)[0];
+                popup_cd4d358924e4879374cc9e76c4401f3a.setContent(html_5f75c2ad7dd5a3202266fc0b8e0d49f9);
+            
+        
+
+        marker_fd2d7d3e3668b18e9aad34f597f7a8c4.bindPopup(popup_cd4d358924e4879374cc9e76c4401f3a)
+        ;
+
+        
+    
+    
+                marker_fd2d7d3e3668b18e9aad34f597f7a8c4.setIcon(icon_f05fc77fef8e9455c7c53837f59c6def);
+            
+    
+            var marker_d59442d46ec111af356ea03a62c1b2e4 = L.marker(
+                [34.2357, -118.4938],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_72c2c2141e782609dc61b8912b5938f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d153a7068ef44bd6d9ecb15c0a839a13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_39fd34fe8816b411b0b5ccfb603bceef = $(`<div id="html_39fd34fe8816b411b0b5ccfb603bceef" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2020-11-19 15:45:00<br>             Location: 16600    NORDHOFF                     ST, Devonshire             </div>`)[0];
+                popup_d153a7068ef44bd6d9ecb15c0a839a13.setContent(html_39fd34fe8816b411b0b5ccfb603bceef);
+            
+        
+
+        marker_d59442d46ec111af356ea03a62c1b2e4.bindPopup(popup_d153a7068ef44bd6d9ecb15c0a839a13)
+        ;
+
+        
+    
+    
+                marker_d59442d46ec111af356ea03a62c1b2e4.setIcon(icon_72c2c2141e782609dc61b8912b5938f0);
+            
+    
+            var marker_812c925e907dd8cd60165d58452daa54 = L.marker(
+                [33.9976, -118.467],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_30ada219443f4298a7d970feab665a33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb67e18a241205bf4a59fc1f9507151c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82ab6f98c66b087368d3797b85e8f345 = $(`<div id="html_82ab6f98c66b087368d3797b85e8f345" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-01-12 00:20:00<br>             Location: VIA MARINA, Pacific             </div>`)[0];
+                popup_eb67e18a241205bf4a59fc1f9507151c.setContent(html_82ab6f98c66b087368d3797b85e8f345);
+            
+        
+
+        marker_812c925e907dd8cd60165d58452daa54.bindPopup(popup_eb67e18a241205bf4a59fc1f9507151c)
+        ;
+
+        
+    
+    
+                marker_812c925e907dd8cd60165d58452daa54.setIcon(icon_30ada219443f4298a7d970feab665a33);
+            
+    
+            var marker_d4f5278c787ed7cb4c56e9879d5a19f9 = L.marker(
+                [33.9479, -118.386],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_9342d798b9be5d09e8ebff5506c5167b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6bcbb9eade3ed00a3eb7bb6c5a01ffe7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc1560655e5d32193e408931ce1104f3 = $(`<div id="html_cc1560655e5d32193e408931ce1104f3" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-01-18 16:15:00<br>             Location: 9700    AIRPORT                      BL, Pacific             </div>`)[0];
+                popup_6bcbb9eade3ed00a3eb7bb6c5a01ffe7.setContent(html_cc1560655e5d32193e408931ce1104f3);
+            
+        
+
+        marker_d4f5278c787ed7cb4c56e9879d5a19f9.bindPopup(popup_6bcbb9eade3ed00a3eb7bb6c5a01ffe7)
+        ;
+
+        
+    
+    
+                marker_d4f5278c787ed7cb4c56e9879d5a19f9.setIcon(icon_9342d798b9be5d09e8ebff5506c5167b);
+            
+    
+            var marker_beab8c26bb15bf8ff465174dbf9266ff = L.marker(
+                [33.988, -118.4703],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_2f3fc598083f6dc1d6febc4ffb0f40bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ca5a0a295bcefec9cf7ed373e6f6cb2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c2a93767022d79a7b40f0a8a397bf9ba = $(`<div id="html_c2a93767022d79a7b40f0a8a397bf9ba" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-01-21 08:30:00<br>             Location: 1900    OCEAN FRONT WALK             WK, Pacific             </div>`)[0];
+                popup_ca5a0a295bcefec9cf7ed373e6f6cb2f.setContent(html_c2a93767022d79a7b40f0a8a397bf9ba);
+            
+        
+
+        marker_beab8c26bb15bf8ff465174dbf9266ff.bindPopup(popup_ca5a0a295bcefec9cf7ed373e6f6cb2f)
+        ;
+
+        
+    
+    
+                marker_beab8c26bb15bf8ff465174dbf9266ff.setIcon(icon_2f3fc598083f6dc1d6febc4ffb0f40bb);
+            
+    
+            var marker_0411eb156af99086c8d9450603593558 = L.marker(
+                [33.9834, -118.2652],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_485d6fd1e7de280e0e6374316cd7e4d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fdb892f854e3f6d94132c70f813f8880 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c85883d21c6939879fcfb115b9f236b = $(`<div id="html_7c85883d21c6939879fcfb115b9f236b" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-01-28 12:50:00<br>             Location: AVALON, Newton             </div>`)[0];
+                popup_fdb892f854e3f6d94132c70f813f8880.setContent(html_7c85883d21c6939879fcfb115b9f236b);
+            
+        
+
+        marker_0411eb156af99086c8d9450603593558.bindPopup(popup_fdb892f854e3f6d94132c70f813f8880)
+        ;
+
+        
+    
+    
+                marker_0411eb156af99086c8d9450603593558.setIcon(icon_485d6fd1e7de280e0e6374316cd7e4d3);
+            
+    
+            var marker_0efb92cf7fbd229a88b7ad2492c4be23 = L.marker(
+                [34.044, -118.2103],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_6d1480294fdee9cc37b7c5b5cdcc4b1a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b1a2644538e8d64ce3256e8f734e4a52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4cebfe9de173953198ead19fc62f700 = $(`<div id="html_b4cebfe9de173953198ead19fc62f700" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-02-09 13:00:00<br>             Location: 1ST                          ST, Hollenbeck             </div>`)[0];
+                popup_b1a2644538e8d64ce3256e8f734e4a52.setContent(html_b4cebfe9de173953198ead19fc62f700);
+            
+        
+
+        marker_0efb92cf7fbd229a88b7ad2492c4be23.bindPopup(popup_b1a2644538e8d64ce3256e8f734e4a52)
+        ;
+
+        
+    
+    
+                marker_0efb92cf7fbd229a88b7ad2492c4be23.setIcon(icon_6d1480294fdee9cc37b7c5b5cdcc4b1a);
+            
+    
+            var marker_cd85ed3f3431e2fd25c20ff82fc8bd5b = L.marker(
+                [34.0447, -118.2133],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_29b42230d2bc7f2e7bfe3e0d0e25844a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_731ec33be40b3afc559a242b840a810c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e547b73641e10dbb449f35fb88a645d8 = $(`<div id="html_e547b73641e10dbb449f35fb88a645d8" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-02-09 20:00:00<br>             Location: 2100 E  1ST                          ST, Hollenbeck             </div>`)[0];
+                popup_731ec33be40b3afc559a242b840a810c.setContent(html_e547b73641e10dbb449f35fb88a645d8);
+            
+        
+
+        marker_cd85ed3f3431e2fd25c20ff82fc8bd5b.bindPopup(popup_731ec33be40b3afc559a242b840a810c)
+        ;
+
+        
+    
+    
+                marker_cd85ed3f3431e2fd25c20ff82fc8bd5b.setIcon(icon_29b42230d2bc7f2e7bfe3e0d0e25844a);
+            
+    
+            var marker_de12025f8a938665505e4f37e902a783 = L.marker(
+                [33.9832, -118.4414],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_7587c93cf5e248a7adcc2fb0cf6f49e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adad2e5787d0933807510d1b78af266e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a29622d177a9f82e96e408c94dbff2f = $(`<div id="html_0a29622d177a9f82e96e408c94dbff2f" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-02-24 00:12:00<br>             Location: 4600    LINCOLN                      BL, Pacific             </div>`)[0];
+                popup_adad2e5787d0933807510d1b78af266e.setContent(html_0a29622d177a9f82e96e408c94dbff2f);
+            
+        
+
+        marker_de12025f8a938665505e4f37e902a783.bindPopup(popup_adad2e5787d0933807510d1b78af266e)
+        ;
+
+        
+    
+    
+                marker_de12025f8a938665505e4f37e902a783.setIcon(icon_7587c93cf5e248a7adcc2fb0cf6f49e6);
+            
+    
+            var marker_41c6121bda3ba3b2deec39b4fa8da3fd = L.marker(
+                [33.9937, -118.452],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_76994f1089c614176ec6b4b7d2a180e1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b221bfcd4ed571ec1db16b20057dd71e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fe25f0353559732e9b16f7b1b7e94be = $(`<div id="html_2fe25f0353559732e9b16f7b1b7e94be" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-02-25 16:50:00<br>             Location: 2400    LINCOLN                      BL, Pacific             </div>`)[0];
+                popup_b221bfcd4ed571ec1db16b20057dd71e.setContent(html_2fe25f0353559732e9b16f7b1b7e94be);
+            
+        
+
+        marker_41c6121bda3ba3b2deec39b4fa8da3fd.bindPopup(popup_b221bfcd4ed571ec1db16b20057dd71e)
+        ;
+
+        
+    
+    
+                marker_41c6121bda3ba3b2deec39b4fa8da3fd.setIcon(icon_76994f1089c614176ec6b4b7d2a180e1);
+            
+    
+            var marker_b39eb30207cb4cae7eec1f6de20e1e6e = L.marker(
+                [33.9937, -118.452],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_0ba778ade5b6e103ffaa5bc418bd9bb2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2bd3b40415cb711d7d17c9c4c7a421c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18ba7d2ce28b92b0d5ba3b7ac39a142b = $(`<div id="html_18ba7d2ce28b92b0d5ba3b7ac39a142b" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-02-25 16:50:00<br>             Location: 2400    LINCOLN                      BL, Pacific             </div>`)[0];
+                popup_2bd3b40415cb711d7d17c9c4c7a421c5.setContent(html_18ba7d2ce28b92b0d5ba3b7ac39a142b);
+            
+        
+
+        marker_b39eb30207cb4cae7eec1f6de20e1e6e.bindPopup(popup_2bd3b40415cb711d7d17c9c4c7a421c5)
+        ;
+
+        
+    
+    
+                marker_b39eb30207cb4cae7eec1f6de20e1e6e.setIcon(icon_0ba778ade5b6e103ffaa5bc418bd9bb2);
+            
+    
+            var marker_876215321c2f8c25ef8894470910f91f = L.marker(
+                [0.0, 0.0],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_d40768510d877affe1995fafe5aa7ac8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0689d9a47653701aab510e652d24862e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66c395f75c20047f40d4bf86131eb3b0 = $(`<div id="html_66c395f75c20047f40d4bf86131eb3b0" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-05-05 14:30:00<br>             Location: 600    OCEAN FRONT                  WK, Pacific             </div>`)[0];
+                popup_0689d9a47653701aab510e652d24862e.setContent(html_66c395f75c20047f40d4bf86131eb3b0);
+            
+        
+
+        marker_876215321c2f8c25ef8894470910f91f.bindPopup(popup_0689d9a47653701aab510e652d24862e)
+        ;
+
+        
+    
+    
+                marker_876215321c2f8c25ef8894470910f91f.setIcon(icon_d40768510d877affe1995fafe5aa7ac8);
+            
+    
+            var marker_13d26342c4eddbbb45fcfd6732bf2ec2 = L.marker(
+                [33.9761, -118.2849],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_3fea53b0ff9d494a58241475ab89f876 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f1f5a96ac78ac6126e0f315050483aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9afc89b81c13d4808bf53608a90bac71 = $(`<div id="html_9afc89b81c13d4808bf53608a90bac71" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-05-23 15:45:00<br>             Location: ESTRELLA                     ST, 77th Street             </div>`)[0];
+                popup_2f1f5a96ac78ac6126e0f315050483aa.setContent(html_9afc89b81c13d4808bf53608a90bac71);
+            
+        
+
+        marker_13d26342c4eddbbb45fcfd6732bf2ec2.bindPopup(popup_2f1f5a96ac78ac6126e0f315050483aa)
+        ;
+
+        
+    
+    
+                marker_13d26342c4eddbbb45fcfd6732bf2ec2.setIcon(icon_3fea53b0ff9d494a58241475ab89f876);
+            
+    
+            var marker_2ad63e7eb5a8b5a420b012a075931a7d = L.marker(
+                [34.0943, -118.331],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_fc3ea932d0455f445343408aa6bc1b13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f556a0f15d678fac2748fcebfb022ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef6b857cf2c08e51544353e1eb2a7844 = $(`<div id="html_ef6b857cf2c08e51544353e1eb2a7844" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-08-04 00:05:00<br>             Location: 1300    WILCOX, Hollywood             </div>`)[0];
+                popup_7f556a0f15d678fac2748fcebfb022ce.setContent(html_ef6b857cf2c08e51544353e1eb2a7844);
+            
+        
+
+        marker_2ad63e7eb5a8b5a420b012a075931a7d.bindPopup(popup_7f556a0f15d678fac2748fcebfb022ce)
+        ;
+
+        
+    
+    
+                marker_2ad63e7eb5a8b5a420b012a075931a7d.setIcon(icon_fc3ea932d0455f445343408aa6bc1b13);
+            
+    
+            var marker_4ce8b54db41320d7c2820686293f0da3 = L.marker(
+                [34.061, -118.2775],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_3f136fd8d40cd9083e58bba8c2e5e5d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_639b43da993f72188df85dd475171a8b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9a733a855778b173ed64188cd5a9e3e = $(`<div id="html_d9a733a855778b173ed64188cd5a9e3e" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-08-16 20:45:00<br>             Location: 6TH                          ST, Rampart             </div>`)[0];
+                popup_639b43da993f72188df85dd475171a8b.setContent(html_d9a733a855778b173ed64188cd5a9e3e);
+            
+        
+
+        marker_4ce8b54db41320d7c2820686293f0da3.bindPopup(popup_639b43da993f72188df85dd475171a8b)
+        ;
+
+        
+    
+    
+                marker_4ce8b54db41320d7c2820686293f0da3.setIcon(icon_3f136fd8d40cd9083e58bba8c2e5e5d7);
+            
+    
+            var marker_86399236a57f577b9ad4f88280347f8e = L.marker(
+                [34.1837, -118.4465],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_da39418849c5711d58515289d55c551c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_de5726149f902aec7d9f8c345d68caa8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0bfbae07fcc413978df9b7496b49739b = $(`<div id="html_0bfbae07fcc413978df9b7496b49739b" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-09-28 05:45:00<br>             Location: 6200    SYLMAR                       AV, Van Nuys             </div>`)[0];
+                popup_de5726149f902aec7d9f8c345d68caa8.setContent(html_0bfbae07fcc413978df9b7496b49739b);
+            
+        
+
+        marker_86399236a57f577b9ad4f88280347f8e.bindPopup(popup_de5726149f902aec7d9f8c345d68caa8)
+        ;
+
+        
+    
+    
+                marker_86399236a57f577b9ad4f88280347f8e.setIcon(icon_da39418849c5711d58515289d55c551c);
+            
+    
+            var marker_dda086daa0f36af7bc378027364043e8 = L.marker(
+                [34.0362, -118.3413],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_592020517ac48ee4634e83b3b6c328e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_67afa959ad7b8c18a4cd2e0521c3e689 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b78ccda78f9515549da1279ec466241c = $(`<div id="html_b78ccda78f9515549da1279ec466241c" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-11-15 01:15:00<br>             Location: 2200    VINEYARD                     AV, Wilshire             </div>`)[0];
+                popup_67afa959ad7b8c18a4cd2e0521c3e689.setContent(html_b78ccda78f9515549da1279ec466241c);
+            
+        
+
+        marker_dda086daa0f36af7bc378027364043e8.bindPopup(popup_67afa959ad7b8c18a4cd2e0521c3e689)
+        ;
+
+        
+    
+    
+                marker_dda086daa0f36af7bc378027364043e8.setIcon(icon_592020517ac48ee4634e83b3b6c328e9);
+            
+    
+            var marker_ee4912ee702576ddbb35c2ff2a57bda6 = L.marker(
+                [0.0, 0.0],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_b13463cd57eaa98f613fb8c394cf21c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f7f0617c774604797b917a15f7562c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96477b2e3b78571c9b95c2c72552c14b = $(`<div id="html_96477b2e3b78571c9b95c2c72552c14b" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2021-12-05 20:50:00<br>             Location: BAGLEY                       AV, Pacific             </div>`)[0];
+                popup_3f7f0617c774604797b917a15f7562c7.setContent(html_96477b2e3b78571c9b95c2c72552c14b);
+            
+        
+
+        marker_ee4912ee702576ddbb35c2ff2a57bda6.bindPopup(popup_3f7f0617c774604797b917a15f7562c7)
+        ;
+
+        
+    
+    
+                marker_ee4912ee702576ddbb35c2ff2a57bda6.setIcon(icon_b13463cd57eaa98f613fb8c394cf21c1);
+            
+    
+            var marker_8c5d8f8a2975ccabaab6cafffda968ca = L.marker(
+                [34.0462, -118.3041],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_c2edf1d280cf8b97383409a157a87b58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_35fdc6cbd92a077349dd9168e1f150fc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a08716ffbc5dde2b6a3acff7ff8c24b = $(`<div id="html_8a08716ffbc5dde2b6a3acff7ff8c24b" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2022-04-24 07:35:00<br>             Location: 1400 S  HARVARD                      BL, Olympic             </div>`)[0];
+                popup_35fdc6cbd92a077349dd9168e1f150fc.setContent(html_8a08716ffbc5dde2b6a3acff7ff8c24b);
+            
+        
+
+        marker_8c5d8f8a2975ccabaab6cafffda968ca.bindPopup(popup_35fdc6cbd92a077349dd9168e1f150fc)
+        ;
+
+        
+    
+    
+                marker_8c5d8f8a2975ccabaab6cafffda968ca.setIcon(icon_c2edf1d280cf8b97383409a157a87b58);
+            
+    
+            var marker_89a6ed96fcb089174f2a9690dc3d708e = L.marker(
+                [34.1715, -118.5428],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_17498f826954c450ae341f03548182f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f491d1159a3eaaa14ea5f0b23eb42a00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a70fcc058e693971e37f1f994212787f = $(`<div id="html_a70fcc058e693971e37f1f994212787f" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2022-09-23 17:30:00<br>             Location: BURBANK                      BL, West Valley             </div>`)[0];
+                popup_f491d1159a3eaaa14ea5f0b23eb42a00.setContent(html_a70fcc058e693971e37f1f994212787f);
+            
+        
+
+        marker_89a6ed96fcb089174f2a9690dc3d708e.bindPopup(popup_f491d1159a3eaaa14ea5f0b23eb42a00)
+        ;
+
+        
+    
+    
+                marker_89a6ed96fcb089174f2a9690dc3d708e.setIcon(icon_17498f826954c450ae341f03548182f2);
+            
+    
+            var marker_8d670e4b85f8d19c8007e3885de8be84 = L.marker(
+                [34.3075, -118.4432],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_60f67471474b68c0d48b464a27ec10ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_108cf48981685d750611ad5903abc645 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_39ff0d14bfceb3b2d8117ad5eca32bdb = $(`<div id="html_39ff0d14bfceb3b2d8117ad5eca32bdb" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2023-05-05 11:45:00<br>             Location: BORDEN, Mission             </div>`)[0];
+                popup_108cf48981685d750611ad5903abc645.setContent(html_39ff0d14bfceb3b2d8117ad5eca32bdb);
+            
+        
+
+        marker_8d670e4b85f8d19c8007e3885de8be84.bindPopup(popup_108cf48981685d750611ad5903abc645)
+        ;
+
+        
+    
+    
+                marker_8d670e4b85f8d19c8007e3885de8be84.setIcon(icon_60f67471474b68c0d48b464a27ec10ad);
+            
+    
+            var marker_3866ad8849d0b52ad559534bcecf519d = L.marker(
+                [34.3075, -118.4432],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_23e3c0c08da9841f55909436eed30d0a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_115bb464f8b9442d6a4b5e6776041ec5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c20c540aaf5e2bbbf7ee6f7d323608d8 = $(`<div id="html_c20c540aaf5e2bbbf7ee6f7d323608d8" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2023-05-05 11:50:00<br>             Location: BORDEN, Mission             </div>`)[0];
+                popup_115bb464f8b9442d6a4b5e6776041ec5.setContent(html_c20c540aaf5e2bbbf7ee6f7d323608d8);
+            
+        
+
+        marker_3866ad8849d0b52ad559534bcecf519d.bindPopup(popup_115bb464f8b9442d6a4b5e6776041ec5)
+        ;
+
+        
+    
+    
+                marker_3866ad8849d0b52ad559534bcecf519d.setIcon(icon_23e3c0c08da9841f55909436eed30d0a);
+            
+    
+            var marker_53e2225c5f4eee728b93bce29260c23d = L.marker(
+                [33.9176, -118.2916],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_4843a1adf355db88648a054ec52872f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_470de44730a2e015b40bf722c55c4080 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f4cee48c0d2ce42f86583e2fed7c7b73 = $(`<div id="html_f4cee48c0d2ce42f86583e2fed7c7b73" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2023-05-29 01:00:00<br>             Location: 126TH                        ST, Southeast             </div>`)[0];
+                popup_470de44730a2e015b40bf722c55c4080.setContent(html_f4cee48c0d2ce42f86583e2fed7c7b73);
+            
+        
+
+        marker_53e2225c5f4eee728b93bce29260c23d.bindPopup(popup_470de44730a2e015b40bf722c55c4080)
+        ;
+
+        
+    
+    
+                marker_53e2225c5f4eee728b93bce29260c23d.setIcon(icon_4843a1adf355db88648a054ec52872f1);
+            
+    
+            var marker_a6775d536d88695f3d5e1840f9b71c32 = L.marker(
+                [33.9765, -118.2827],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_2ebcfeaf504cdf537aabb4caec0cbf04 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dbff234f3542674f159628b8ff809b13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c4ae7dd37596781d3c94d4766005ebc = $(`<div id="html_4c4ae7dd37596781d3c94d4766005ebc" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2023-11-26 20:15:00<br>             Location: 70TH, 77th Street             </div>`)[0];
+                popup_dbff234f3542674f159628b8ff809b13.setContent(html_4c4ae7dd37596781d3c94d4766005ebc);
+            
+        
+
+        marker_a6775d536d88695f3d5e1840f9b71c32.bindPopup(popup_dbff234f3542674f159628b8ff809b13)
+        ;
+
+        
+    
+    
+                marker_a6775d536d88695f3d5e1840f9b71c32.setIcon(icon_2ebcfeaf504cdf537aabb4caec0cbf04);
+            
+    
+            var marker_30cd5cdb399f7b3f890ccceb8ceb7714 = L.marker(
+                [34.1001, -118.3092],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_dfc58d35dd467045030d9bef2ad0d41a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a5de4eacefc515fd50be4599e84d6902 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abf30eceb4640868739be7dcc319f5d2 = $(`<div id="html_abf30eceb4640868739be7dcc319f5d2" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2023-12-11 14:00:00<br>             Location: 1600 N  WESTERN                      AV, Hollywood             </div>`)[0];
+                popup_a5de4eacefc515fd50be4599e84d6902.setContent(html_abf30eceb4640868739be7dcc319f5d2);
+            
+        
+
+        marker_30cd5cdb399f7b3f890ccceb8ceb7714.bindPopup(popup_a5de4eacefc515fd50be4599e84d6902)
+        ;
+
+        
+    
+    
+                marker_30cd5cdb399f7b3f890ccceb8ceb7714.setIcon(icon_dfc58d35dd467045030d9bef2ad0d41a);
+            
+    
+            var marker_56f07f21ccf2b8395373e7e3443a7074 = L.marker(
+                [34.3076, -118.4497],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_5dc59f4b0d26750529014a5ad20ea3f5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b630e22f8957ffdf65d740514f9091b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3666685f6088d27f5071800912090ffe = $(`<div id="html_3666685f6088d27f5071800912090ffe" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2024-01-18 09:30:00<br>             Location: GLENOAKS, Mission             </div>`)[0];
+                popup_b630e22f8957ffdf65d740514f9091b3.setContent(html_3666685f6088d27f5071800912090ffe);
+            
+        
+
+        marker_56f07f21ccf2b8395373e7e3443a7074.bindPopup(popup_b630e22f8957ffdf65d740514f9091b3)
+        ;
+
+        
+    
+    
+                marker_56f07f21ccf2b8395373e7e3443a7074.setIcon(icon_5dc59f4b0d26750529014a5ad20ea3f5);
+            
+    
+            var marker_3d7043b83095ef431c6767ccde955b4c = L.marker(
+                [34.3076, -118.4497],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_3068313bcda676dd91f8cb5bb9a31d96 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_761f04cc6f44daa865174dcad2c91fa0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13095a5fc01cebf2e847dae35b53ea41 = $(`<div id="html_13095a5fc01cebf2e847dae35b53ea41" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2024-01-18 09:30:00<br>             Location: GLENOAKS, Mission             </div>`)[0];
+                popup_761f04cc6f44daa865174dcad2c91fa0.setContent(html_13095a5fc01cebf2e847dae35b53ea41);
+            
+        
+
+        marker_3d7043b83095ef431c6767ccde955b4c.bindPopup(popup_761f04cc6f44daa865174dcad2c91fa0)
+        ;
+
+        
+    
+    
+                marker_3d7043b83095ef431c6767ccde955b4c.setIcon(icon_3068313bcda676dd91f8cb5bb9a31d96);
+            
+    
+            var marker_70ba007d33bd92d691aaf9b848fdeb4d = L.marker(
+                [34.0982, -118.2896],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_bc455f59269a7def6583b24e10bae0d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c7794b5125bf25e929a3c94556ecbc22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_567152d80afa67d35e20506b41e085e8 = $(`<div id="html_567152d80afa67d35e20506b41e085e8" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2024-07-28 05:40:00<br>             Location: 4600 W  SUNSET                       BL, Northeast             </div>`)[0];
+                popup_c7794b5125bf25e929a3c94556ecbc22.setContent(html_567152d80afa67d35e20506b41e085e8);
+            
+        
+
+        marker_70ba007d33bd92d691aaf9b848fdeb4d.bindPopup(popup_c7794b5125bf25e929a3c94556ecbc22)
+        ;
+
+        
+    
+    
+                marker_70ba007d33bd92d691aaf9b848fdeb4d.setIcon(icon_bc455f59269a7def6583b24e10bae0d1);
+            
+    
+            var marker_77073348c6e1b17741b2ade442595513 = L.marker(
+                [34.0039, -118.2609],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_ade0bd2cacf0022010a93a202c81b192 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d235eedd44757698965998d994660bed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aaed47da3098b714ff7aec6679a4ec61 = $(`<div id="html_aaed47da3098b714ff7aec6679a4ec61" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2024-09-16 17:50:00<br>             Location: VERNON                       AV, Newton             </div>`)[0];
+                popup_d235eedd44757698965998d994660bed.setContent(html_aaed47da3098b714ff7aec6679a4ec61);
+            
+        
+
+        marker_77073348c6e1b17741b2ade442595513.bindPopup(popup_d235eedd44757698965998d994660bed)
+        ;
+
+        
+    
+    
+                marker_77073348c6e1b17741b2ade442595513.setIcon(icon_ade0bd2cacf0022010a93a202c81b192);
+            
+    
+            var marker_54657f7292ee72dc294b35197f2f4228 = L.marker(
+                [33.9998, -118.4645],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_ed7184d498d707a34071056b17142a03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb307648b68fe6c284d5c477a22c0020 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b151c535fd02b22c3c54e832cf15cc8c = $(`<div id="html_b151c535fd02b22c3c54e832cf15cc8c" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2024-11-13 14:00:00<br>             Location: LINCOLN                      BL, Pacific             </div>`)[0];
+                popup_fb307648b68fe6c284d5c477a22c0020.setContent(html_b151c535fd02b22c3c54e832cf15cc8c);
+            
+        
+
+        marker_54657f7292ee72dc294b35197f2f4228.bindPopup(popup_fb307648b68fe6c284d5c477a22c0020)
+        ;
+
+        
+    
+    
+                marker_54657f7292ee72dc294b35197f2f4228.setIcon(icon_ed7184d498d707a34071056b17142a03);
+            
+    
+            var marker_5051635efb65e97e1617d82fbbb30153 = L.marker(
+                [34.172, -118.3789],
+                {
+}
+            ).addTo(marker_cluster_87705a17456d70ad4df97a9b68ff8e0e);
+        
+    
+            var icon_33c8fdffcde2f7ec2cd0afafd69c32d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f1c99c8ae9576d88674a808eaa036bed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e2ba08137744aab260f6aa2dcca0f70 = $(`<div id="html_1e2ba08137744aab260f6aa2dcca0f70" style="width: 100.0%; height: 100.0%;">             Crime: Pre-Delinquency<br>             Date: 2024-12-02 08:50:00<br>             Location: 5300    LANKERSHIM                   BL, N Hollywood             </div>`)[0];
+                popup_f1c99c8ae9576d88674a808eaa036bed.setContent(html_1e2ba08137744aab260f6aa2dcca0f70);
+            
+        
+
+        marker_5051635efb65e97e1617d82fbbb30153.bindPopup(popup_f1c99c8ae9576d88674a808eaa036bed)
+        ;
+
+        
+    
+    
+                marker_5051635efb65e97e1617d82fbbb30153.setIcon(icon_33c8fdffcde2f7ec2cd0afafd69c32d1);
+            
+    
+            marker_cluster_87705a17456d70ad4df97a9b68ff8e0e.addTo(map_dd81f7fc9a5b27656cddb9224ba4c33f);
+        
+</script>
+</html>

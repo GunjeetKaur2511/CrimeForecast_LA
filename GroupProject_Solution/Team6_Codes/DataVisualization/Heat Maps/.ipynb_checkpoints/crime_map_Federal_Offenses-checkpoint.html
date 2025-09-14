@@ -1,0 +1,4734 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f6a1ab0376cb4371dfbec12e8f262ed2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f6a1ab0376cb4371dfbec12e8f262ed2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f6a1ab0376cb4371dfbec12e8f262ed2 = L.map(
+                "map_f6a1ab0376cb4371dfbec12e8f262ed2",
+                {
+                    center: [34.0655, -118.35466393442624],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5bf067f4db2efad50bc6f6153e919a34 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5bf067f4db2efad50bc6f6153e919a34.addTo(map_f6a1ab0376cb4371dfbec12e8f262ed2);
+        
+    
+            var marker_cluster_37c1b197261ca3b1ae049d3817cbbedf = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_715c4b4beeb14e87255039f785d6dbc8 = L.marker(
+                [34.0155, -118.2556],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_1d0b3ab51255028fb1b2ed3d2475a744 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1b3b9458f92f4035223b066258aa9feb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_325fb07f4af90857e6309be0ba2a1b63 = $(`<div id="html_325fb07f4af90857e6309be0ba2a1b63" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-01-01 01:40:00<br>             Location: 29TH                         ST, Newton             </div>`)[0];
+                popup_1b3b9458f92f4035223b066258aa9feb.setContent(html_325fb07f4af90857e6309be0ba2a1b63);
+            
+        
+
+        marker_715c4b4beeb14e87255039f785d6dbc8.bindPopup(popup_1b3b9458f92f4035223b066258aa9feb)
+        ;
+
+        
+    
+    
+                marker_715c4b4beeb14e87255039f785d6dbc8.setIcon(icon_1d0b3ab51255028fb1b2ed3d2475a744);
+            
+    
+            var marker_7ebdff2532ed5c14c06b2f53f0b31d5d = L.marker(
+                [33.942, -118.4095],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_b7b76aa4de291680bd6b9dc5815ffbbe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_765b37d5b0b9b27e14d126a33ae51311 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6bfae565127979c5191344cc5c87d423 = $(`<div id="html_6bfae565127979c5191344cc5c87d423" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-01-08 12:00:00<br>             Location: 200    WORLD WAY                    WY, Pacific             </div>`)[0];
+                popup_765b37d5b0b9b27e14d126a33ae51311.setContent(html_6bfae565127979c5191344cc5c87d423);
+            
+        
+
+        marker_7ebdff2532ed5c14c06b2f53f0b31d5d.bindPopup(popup_765b37d5b0b9b27e14d126a33ae51311)
+        ;
+
+        
+    
+    
+                marker_7ebdff2532ed5c14c06b2f53f0b31d5d.setIcon(icon_b7b76aa4de291680bd6b9dc5815ffbbe);
+            
+    
+            var marker_51a7ae0ebc40ab0c93451f4f7cb54e3b = L.marker(
+                [34.0757, -118.2605],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_f3c9c644a488aaf7a20e03f3ed167f23 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e5cf9a6cea5358d94a492fd349f6ad31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b727c603002f3bcd20a0503e82a45c9a = $(`<div id="html_b727c603002f3bcd20a0503e82a45c9a" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-01-28 10:00:00<br>             Location: PARK                         AV, Rampart             </div>`)[0];
+                popup_e5cf9a6cea5358d94a492fd349f6ad31.setContent(html_b727c603002f3bcd20a0503e82a45c9a);
+            
+        
+
+        marker_51a7ae0ebc40ab0c93451f4f7cb54e3b.bindPopup(popup_e5cf9a6cea5358d94a492fd349f6ad31)
+        ;
+
+        
+    
+    
+                marker_51a7ae0ebc40ab0c93451f4f7cb54e3b.setIcon(icon_f3c9c644a488aaf7a20e03f3ed167f23);
+            
+    
+            var marker_8f1f6564901d6eab5e445bbb3ecadb37 = L.marker(
+                [33.9664, -118.309],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_fb57d1add09a3a1edccaa359a5b71c75 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_785406962c9fe60e6034f44c75266553 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d42928b06873f014a494e9e8524cc89c = $(`<div id="html_d42928b06873f014a494e9e8524cc89c" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-01-28 13:00:00<br>             Location: 1800 W  80TH                         ST, 77th Street             </div>`)[0];
+                popup_785406962c9fe60e6034f44c75266553.setContent(html_d42928b06873f014a494e9e8524cc89c);
+            
+        
+
+        marker_8f1f6564901d6eab5e445bbb3ecadb37.bindPopup(popup_785406962c9fe60e6034f44c75266553)
+        ;
+
+        
+    
+    
+                marker_8f1f6564901d6eab5e445bbb3ecadb37.setIcon(icon_fb57d1add09a3a1edccaa359a5b71c75);
+            
+    
+            var marker_509006a093f3ca32cdfe8523af36a976 = L.marker(
+                [33.9431, -118.3743],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_7f2b00bba3f7a837e8b2ab2f0c1b5371 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e49f8f6eec88f4edb0aeaa803716da23 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f23b090ba540383a38b1cc236ad4d07 = $(`<div id="html_2f23b090ba540383a38b1cc236ad4d07" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-02-06 17:15:00<br>             Location: CENTURY, Pacific             </div>`)[0];
+                popup_e49f8f6eec88f4edb0aeaa803716da23.setContent(html_2f23b090ba540383a38b1cc236ad4d07);
+            
+        
+
+        marker_509006a093f3ca32cdfe8523af36a976.bindPopup(popup_e49f8f6eec88f4edb0aeaa803716da23)
+        ;
+
+        
+    
+    
+                marker_509006a093f3ca32cdfe8523af36a976.setIcon(icon_7f2b00bba3f7a837e8b2ab2f0c1b5371);
+            
+    
+            var marker_ff5ded9f8021b4c8ba61e9053b2ffb5d = L.marker(
+                [34.0544, -118.2723],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_46fa77dd8f92fceb10261784e1b2012d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a61e5c1462deda4d0d21475785590bee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_58c1f9a93e930b19e73311a241af1a52 = $(`<div id="html_58c1f9a93e930b19e73311a241af1a52" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-02-08 21:45:00<br>             Location: BEACON, Rampart             </div>`)[0];
+                popup_a61e5c1462deda4d0d21475785590bee.setContent(html_58c1f9a93e930b19e73311a241af1a52);
+            
+        
+
+        marker_ff5ded9f8021b4c8ba61e9053b2ffb5d.bindPopup(popup_a61e5c1462deda4d0d21475785590bee)
+        ;
+
+        
+    
+    
+                marker_ff5ded9f8021b4c8ba61e9053b2ffb5d.setIcon(icon_46fa77dd8f92fceb10261784e1b2012d);
+            
+    
+            var marker_3976fddaefe0464cb2cb6f9c9257c449 = L.marker(
+                [34.0515, -118.2424],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_09b4e657c126e4e7a5ed1a6cedf9f2a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5dc01481b9956ef205a2da1005086f69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cff4e4bb77d349e74129263c86da0381 = $(`<div id="html_cff4e4bb77d349e74129263c86da0381" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-05-26 13:00:00<br>             Location: 100 N  LOS ANGELES                  ST, Central             </div>`)[0];
+                popup_5dc01481b9956ef205a2da1005086f69.setContent(html_cff4e4bb77d349e74129263c86da0381);
+            
+        
+
+        marker_3976fddaefe0464cb2cb6f9c9257c449.bindPopup(popup_5dc01481b9956ef205a2da1005086f69)
+        ;
+
+        
+    
+    
+                marker_3976fddaefe0464cb2cb6f9c9257c449.setIcon(icon_09b4e657c126e4e7a5ed1a6cedf9f2a7);
+            
+    
+            var marker_0a3a15b1c8ae0105742252067510374f = L.marker(
+                [34.2573, -118.463],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_e5c78d5c814e0fac2db3ed6913f4029d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33eec194f46a69e05cf62424008c663e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fbbc168a92de01f967d37e7f63052e6 = $(`<div id="html_2fbbc168a92de01f967d37e7f63052e6" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-07-18 14:20:00<br>             Location: 15200    DEVONSHIRE                   ST, Mission             </div>`)[0];
+                popup_33eec194f46a69e05cf62424008c663e.setContent(html_2fbbc168a92de01f967d37e7f63052e6);
+            
+        
+
+        marker_0a3a15b1c8ae0105742252067510374f.bindPopup(popup_33eec194f46a69e05cf62424008c663e)
+        ;
+
+        
+    
+    
+                marker_0a3a15b1c8ae0105742252067510374f.setIcon(icon_e5c78d5c814e0fac2db3ed6913f4029d);
+            
+    
+            var marker_7cf97a5e3cf592ede3b771f2c9d1a536 = L.marker(
+                [34.1431, -118.4052],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_07b51310f5854994e9cd8e5fed4e7cfb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93787889b5be08a8aa16db853656aa0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fecdf034784935030bafef500d438c63 = $(`<div id="html_fecdf034784935030bafef500d438c63" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-07-26 17:10:00<br>             Location: VENTURA, N Hollywood             </div>`)[0];
+                popup_93787889b5be08a8aa16db853656aa0e.setContent(html_fecdf034784935030bafef500d438c63);
+            
+        
+
+        marker_7cf97a5e3cf592ede3b771f2c9d1a536.bindPopup(popup_93787889b5be08a8aa16db853656aa0e)
+        ;
+
+        
+    
+    
+                marker_7cf97a5e3cf592ede3b771f2c9d1a536.setIcon(icon_07b51310f5854994e9cd8e5fed4e7cfb);
+            
+    
+            var marker_63bfe4ab531d0b37e09c924baa8ca429 = L.marker(
+                [33.9622, -118.2608],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_8ffd262e047084109549419302ba8b96 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7157bc6f7c0ffe56fa747a8843a3285f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3937be9412bce4165a6a527c2bfa52d2 = $(`<div id="html_3937be9412bce4165a6a527c2bfa52d2" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-08-06 12:15:00<br>             Location: 7700 S  MCKINLEY, 77th Street             </div>`)[0];
+                popup_7157bc6f7c0ffe56fa747a8843a3285f.setContent(html_3937be9412bce4165a6a527c2bfa52d2);
+            
+        
+
+        marker_63bfe4ab531d0b37e09c924baa8ca429.bindPopup(popup_7157bc6f7c0ffe56fa747a8843a3285f)
+        ;
+
+        
+    
+    
+                marker_63bfe4ab531d0b37e09c924baa8ca429.setIcon(icon_8ffd262e047084109549419302ba8b96);
+            
+    
+            var marker_47628cae18d0569f4c9d06d69b7ff332 = L.marker(
+                [34.1017, -118.3184],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_2b1ac3fe92d777c55876b94691f4fa6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1898a9d14d9897c0e20ac34224da3018 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_019082893471ec669689d107d2e40131 = $(`<div id="html_019082893471ec669689d107d2e40131" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-08-20 20:30:00<br>             Location: 5900    HOLLYWOOD                    BL, Hollywood             </div>`)[0];
+                popup_1898a9d14d9897c0e20ac34224da3018.setContent(html_019082893471ec669689d107d2e40131);
+            
+        
+
+        marker_47628cae18d0569f4c9d06d69b7ff332.bindPopup(popup_1898a9d14d9897c0e20ac34224da3018)
+        ;
+
+        
+    
+    
+                marker_47628cae18d0569f4c9d06d69b7ff332.setIcon(icon_2b1ac3fe92d777c55876b94691f4fa6f);
+            
+    
+            var marker_decf9eb047adeacd158a66a81e3d1870 = L.marker(
+                [34.0515, -118.3643],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_c9deb84c3c4285b486434878b122dc79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71c9caffd396bb16ea2ff7f30243e500 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e6f1e93cc141a43337f3dc5822b2752 = $(`<div id="html_0e6f1e93cc141a43337f3dc5822b2752" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-09-07 09:55:00<br>             Location: 1300 S  OGDEN                        DR, Wilshire             </div>`)[0];
+                popup_71c9caffd396bb16ea2ff7f30243e500.setContent(html_0e6f1e93cc141a43337f3dc5822b2752);
+            
+        
+
+        marker_decf9eb047adeacd158a66a81e3d1870.bindPopup(popup_71c9caffd396bb16ea2ff7f30243e500)
+        ;
+
+        
+    
+    
+                marker_decf9eb047adeacd158a66a81e3d1870.setIcon(icon_c9deb84c3c4285b486434878b122dc79);
+            
+    
+            var marker_2a24bb2e2f20f791fbe956d7530bd362 = L.marker(
+                [34.0138, -118.2565],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_ecdfd9d2f3ff6914dd8eed990aab63d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7a0a6f6606e0aa6750c61afac1404a71 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06c1bb7e73efa05f3547c317321c50c9 = $(`<div id="html_06c1bb7e73efa05f3547c317321c50c9" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-09-29 18:55:00<br>             Location: 33RD                         ST, Newton             </div>`)[0];
+                popup_7a0a6f6606e0aa6750c61afac1404a71.setContent(html_06c1bb7e73efa05f3547c317321c50c9);
+            
+        
+
+        marker_2a24bb2e2f20f791fbe956d7530bd362.bindPopup(popup_7a0a6f6606e0aa6750c61afac1404a71)
+        ;
+
+        
+    
+    
+                marker_2a24bb2e2f20f791fbe956d7530bd362.setIcon(icon_ecdfd9d2f3ff6914dd8eed990aab63d2);
+            
+    
+            var marker_d056b3094fa703e6f863b4ce9ee236c0 = L.marker(
+                [34.1733, -118.5912],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_137a399a9e80707876764686e88b51f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54ed0ab08bb475bce7a48e1eef0c57e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8892af7b53616e4c96c3f2806e466f04 = $(`<div id="html_8892af7b53616e4c96c3f2806e466f04" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-10-05 15:20:00<br>             Location: 21000    BURBANK                      BL, Topanga             </div>`)[0];
+                popup_54ed0ab08bb475bce7a48e1eef0c57e2.setContent(html_8892af7b53616e4c96c3f2806e466f04);
+            
+        
+
+        marker_d056b3094fa703e6f863b4ce9ee236c0.bindPopup(popup_54ed0ab08bb475bce7a48e1eef0c57e2)
+        ;
+
+        
+    
+    
+                marker_d056b3094fa703e6f863b4ce9ee236c0.setIcon(icon_137a399a9e80707876764686e88b51f3);
+            
+    
+            var marker_d09534c644e84cb9ecdd7c9bb3388b2f = L.marker(
+                [33.9854, -118.3255],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_b84273f3ddbab9bca45a212c4b901009 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc24bfdec08115b1b150238c777787da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7cd2429ed01000364a0543091351265b = $(`<div id="html_7cd2429ed01000364a0543091351265b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-10-07 19:40:00<br>             Location: 5900    MADDEN                       AV, 77th Street             </div>`)[0];
+                popup_cc24bfdec08115b1b150238c777787da.setContent(html_7cd2429ed01000364a0543091351265b);
+            
+        
+
+        marker_d09534c644e84cb9ecdd7c9bb3388b2f.bindPopup(popup_cc24bfdec08115b1b150238c777787da)
+        ;
+
+        
+    
+    
+                marker_d09534c644e84cb9ecdd7c9bb3388b2f.setIcon(icon_b84273f3ddbab9bca45a212c4b901009);
+            
+    
+            var marker_348f5065a849d8a5132ab0ad6781a496 = L.marker(
+                [33.9892, -118.2685],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_6b63b5884dd1b16e7a318cb543170e6f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ddf9b3d57ba2ba78f7dd10466bab347 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db21bec588d8967ce08ae3b92dee60bd = $(`<div id="html_db21bec588d8967ce08ae3b92dee60bd" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-10-13 14:45:00<br>             Location: CROCKER, Newton             </div>`)[0];
+                popup_8ddf9b3d57ba2ba78f7dd10466bab347.setContent(html_db21bec588d8967ce08ae3b92dee60bd);
+            
+        
+
+        marker_348f5065a849d8a5132ab0ad6781a496.bindPopup(popup_8ddf9b3d57ba2ba78f7dd10466bab347)
+        ;
+
+        
+    
+    
+                marker_348f5065a849d8a5132ab0ad6781a496.setIcon(icon_6b63b5884dd1b16e7a318cb543170e6f);
+            
+    
+            var marker_d71e0f29e6b287ea3f663885ce2b0530 = L.marker(
+                [34.0363, -118.2672],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_5c4185cd002d183f6837ccd9abcf3c26 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cfbac095c063c43617faa4b8764413bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4dbe742452a0c4d7a6ced125bc95ecf1 = $(`<div id="html_4dbe742452a0c4d7a6ced125bc95ecf1" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-11-12 13:00:00<br>             Location: MARGOT, Central             </div>`)[0];
+                popup_cfbac095c063c43617faa4b8764413bb.setContent(html_4dbe742452a0c4d7a6ced125bc95ecf1);
+            
+        
+
+        marker_d71e0f29e6b287ea3f663885ce2b0530.bindPopup(popup_cfbac095c063c43617faa4b8764413bb)
+        ;
+
+        
+    
+    
+                marker_d71e0f29e6b287ea3f663885ce2b0530.setIcon(icon_5c4185cd002d183f6837ccd9abcf3c26);
+            
+    
+            var marker_4a548fcebead56100d8414a8014c1d3c = L.marker(
+                [34.1613, -118.4917],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_2162424929682c476d3a14b7b1371424 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2db9fb77d95a419e1d3c07b6da50def8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11ae59f12fc5a352e562d5adb105769c = $(`<div id="html_11ae59f12fc5a352e562d5adb105769c" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2020-12-21 02:30:00<br>             Location: 16200    VENTURA                      BL, West Valley             </div>`)[0];
+                popup_2db9fb77d95a419e1d3c07b6da50def8.setContent(html_11ae59f12fc5a352e562d5adb105769c);
+            
+        
+
+        marker_4a548fcebead56100d8414a8014c1d3c.bindPopup(popup_2db9fb77d95a419e1d3c07b6da50def8)
+        ;
+
+        
+    
+    
+                marker_4a548fcebead56100d8414a8014c1d3c.setIcon(icon_2162424929682c476d3a14b7b1371424);
+            
+    
+            var marker_ce155051eadf4054220a00e79c196cd5 = L.marker(
+                [33.942, -118.4095],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_53dd5f10e1ccb2dd9d9e0494ea7e2a04 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f6803b03d2cf120a59dece43c689af90 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a804bc524add8866b436f191ff15c61 = $(`<div id="html_1a804bc524add8866b436f191ff15c61" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-01-03 14:07:00<br>             Location: 300    WORLDWAY, Pacific             </div>`)[0];
+                popup_f6803b03d2cf120a59dece43c689af90.setContent(html_1a804bc524add8866b436f191ff15c61);
+            
+        
+
+        marker_ce155051eadf4054220a00e79c196cd5.bindPopup(popup_f6803b03d2cf120a59dece43c689af90)
+        ;
+
+        
+    
+    
+                marker_ce155051eadf4054220a00e79c196cd5.setIcon(icon_53dd5f10e1ccb2dd9d9e0494ea7e2a04);
+            
+    
+            var marker_f92010e78c4da156d2bfe550bb27e7a2 = L.marker(
+                [33.9449, -118.4061],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_c97fa40525b31f34971231998c1014c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e121217561e32d0394de57578e6b7f4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0dc0ac6281a0e7a038bb8995a3a483ec = $(`<div id="html_0dc0ac6281a0e7a038bb8995a3a483ec" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-01-10 14:57:00<br>             Location: 300    WORLD WAY, Pacific             </div>`)[0];
+                popup_e121217561e32d0394de57578e6b7f4b.setContent(html_0dc0ac6281a0e7a038bb8995a3a483ec);
+            
+        
+
+        marker_f92010e78c4da156d2bfe550bb27e7a2.bindPopup(popup_e121217561e32d0394de57578e6b7f4b)
+        ;
+
+        
+    
+    
+                marker_f92010e78c4da156d2bfe550bb27e7a2.setIcon(icon_c97fa40525b31f34971231998c1014c8);
+            
+    
+            var marker_8d65e14666ed3fb20aa7429aa0aa9b0b = L.marker(
+                [33.9392, -118.2819],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_cb5a43c9bb3682fa31a57823c9d533e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_816b6dd13fec9b224f0e74b1bdc8b882 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1bc72ab88a6faf14520569314cdf0557 = $(`<div id="html_1bc72ab88a6faf14520569314cdf0557" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-02-22 17:40:00<br>             Location: 400 W  107TH                        ST, Southeast             </div>`)[0];
+                popup_816b6dd13fec9b224f0e74b1bdc8b882.setContent(html_1bc72ab88a6faf14520569314cdf0557);
+            
+        
+
+        marker_8d65e14666ed3fb20aa7429aa0aa9b0b.bindPopup(popup_816b6dd13fec9b224f0e74b1bdc8b882)
+        ;
+
+        
+    
+    
+                marker_8d65e14666ed3fb20aa7429aa0aa9b0b.setIcon(icon_cb5a43c9bb3682fa31a57823c9d533e9);
+            
+    
+            var marker_c2701a44920d4c8ae01624a50d3559ee = L.marker(
+                [33.9449, -118.4061],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_7a2fb626ec62dd83be2f9c95d7463d8b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_64f881ff24b74bf4349af50400ceeca5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12634fb27bdf2ffabc0a10f10d35bb1d = $(`<div id="html_12634fb27bdf2ffabc0a10f10d35bb1d" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-03-05 23:00:00<br>             Location: 300    WORLD WAY, Pacific             </div>`)[0];
+                popup_64f881ff24b74bf4349af50400ceeca5.setContent(html_12634fb27bdf2ffabc0a10f10d35bb1d);
+            
+        
+
+        marker_c2701a44920d4c8ae01624a50d3559ee.bindPopup(popup_64f881ff24b74bf4349af50400ceeca5)
+        ;
+
+        
+    
+    
+                marker_c2701a44920d4c8ae01624a50d3559ee.setIcon(icon_7a2fb626ec62dd83be2f9c95d7463d8b);
+            
+    
+            var marker_ab19f2720cbcd587fe81ba5cb3c81805 = L.marker(
+                [34.1017, -118.318],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_ba50d6190f5ad5fc59fc6523ac454f3d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bca0c51b49517ff728ea3c2f673c3af1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_152d5d79ab5e7fa9ba253e11647d31a7 = $(`<div id="html_152d5d79ab5e7fa9ba253e11647d31a7" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-04-17 19:00:00<br>             Location: HOLLYWOOD                    BL, Hollywood             </div>`)[0];
+                popup_bca0c51b49517ff728ea3c2f673c3af1.setContent(html_152d5d79ab5e7fa9ba253e11647d31a7);
+            
+        
+
+        marker_ab19f2720cbcd587fe81ba5cb3c81805.bindPopup(popup_bca0c51b49517ff728ea3c2f673c3af1)
+        ;
+
+        
+    
+    
+                marker_ab19f2720cbcd587fe81ba5cb3c81805.setIcon(icon_ba50d6190f5ad5fc59fc6523ac454f3d);
+            
+    
+            var marker_6e06ac534cb403be8a1a718f1f9547ef = L.marker(
+                [33.9323, -118.2502],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_5c49f8e704059d82c424c721c53c390b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb3ee72206ef3c12083c7f3ba759d89b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_507492d86d32486b3d9245165dc1ec46 = $(`<div id="html_507492d86d32486b3d9245165dc1ec46" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-04-27 16:15:00<br>             Location: 114TH, Southeast             </div>`)[0];
+                popup_fb3ee72206ef3c12083c7f3ba759d89b.setContent(html_507492d86d32486b3d9245165dc1ec46);
+            
+        
+
+        marker_6e06ac534cb403be8a1a718f1f9547ef.bindPopup(popup_fb3ee72206ef3c12083c7f3ba759d89b)
+        ;
+
+        
+    
+    
+                marker_6e06ac534cb403be8a1a718f1f9547ef.setIcon(icon_5c49f8e704059d82c424c721c53c390b);
+            
+    
+            var marker_1761bdaa41913b3f515cb3167ff17ad6 = L.marker(
+                [33.9431, -118.4081],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_5fc7f483e4095ec4d325ee199a30f62f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d679b9b7fca847f5058b96a9bfe9600 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a0fb6aa637c47c851ddfe3b473eaf55 = $(`<div id="html_1a0fb6aa637c47c851ddfe3b473eaf55" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-04-30 07:15:00<br>             Location: 400    WORLD WAY, Pacific             </div>`)[0];
+                popup_1d679b9b7fca847f5058b96a9bfe9600.setContent(html_1a0fb6aa637c47c851ddfe3b473eaf55);
+            
+        
+
+        marker_1761bdaa41913b3f515cb3167ff17ad6.bindPopup(popup_1d679b9b7fca847f5058b96a9bfe9600)
+        ;
+
+        
+    
+    
+                marker_1761bdaa41913b3f515cb3167ff17ad6.setIcon(icon_5fc7f483e4095ec4d325ee199a30f62f);
+            
+    
+            var marker_2842d7a848e4002b8a88c65309a86f75 = L.marker(
+                [34.0448, -118.3539],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_d15b6875d4e93600a4a927560968c5f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_10c1f6f55e509f234fce6565edf346c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb9887de8e6818e5108dbb27fb8fd68f = $(`<div id="html_bb9887de8e6818e5108dbb27fb8fd68f" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-05-05 20:20:00<br>             Location: VENICE, Wilshire             </div>`)[0];
+                popup_10c1f6f55e509f234fce6565edf346c4.setContent(html_bb9887de8e6818e5108dbb27fb8fd68f);
+            
+        
+
+        marker_2842d7a848e4002b8a88c65309a86f75.bindPopup(popup_10c1f6f55e509f234fce6565edf346c4)
+        ;
+
+        
+    
+    
+                marker_2842d7a848e4002b8a88c65309a86f75.setIcon(icon_d15b6875d4e93600a4a927560968c5f9);
+            
+    
+            var marker_17ef54c558a79cae07d47141bf666659 = L.marker(
+                [34.2085, -118.3947],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_8ca96994df8a8f3b014a61dee6c6b0fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8e67fa949b99ece9ee828cd605b87209 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd4438db5cb47dac4d8f56dc95442bfd = $(`<div id="html_cd4438db5cb47dac4d8f56dc95442bfd" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-05-13 16:35:00<br>             Location: 12000    SATICOY                      ST, N Hollywood             </div>`)[0];
+                popup_8e67fa949b99ece9ee828cd605b87209.setContent(html_cd4438db5cb47dac4d8f56dc95442bfd);
+            
+        
+
+        marker_17ef54c558a79cae07d47141bf666659.bindPopup(popup_8e67fa949b99ece9ee828cd605b87209)
+        ;
+
+        
+    
+    
+                marker_17ef54c558a79cae07d47141bf666659.setIcon(icon_8ca96994df8a8f3b014a61dee6c6b0fb);
+            
+    
+            var marker_643dd062f5b714bcc795206d70b0d307 = L.marker(
+                [34.2291, -118.4657],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_76c0f97adb7961c4609085d0fb684687 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_587abec74365fbb492d2ef5a3db3076d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bacef52b0ca09a83a459699b02eaa471 = $(`<div id="html_bacef52b0ca09a83a459699b02eaa471" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-05-14 20:30:00<br>             Location: COLUMBUS, Mission             </div>`)[0];
+                popup_587abec74365fbb492d2ef5a3db3076d.setContent(html_bacef52b0ca09a83a459699b02eaa471);
+            
+        
+
+        marker_643dd062f5b714bcc795206d70b0d307.bindPopup(popup_587abec74365fbb492d2ef5a3db3076d)
+        ;
+
+        
+    
+    
+                marker_643dd062f5b714bcc795206d70b0d307.setIcon(icon_76c0f97adb7961c4609085d0fb684687);
+            
+    
+            var marker_c6ac610946c21cdb360706a8d1632a75 = L.marker(
+                [34.0073, -118.3108],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_f4ddc72825377b90b19a18cfefb5b556 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_697240d5e5aad39a60870742d49c2615 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa9638c8958ea7f399199762f58819fe = $(`<div id="html_fa9638c8958ea7f399199762f58819fe" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-07-18 00:30:00<br>             Location: 45TH                         ST, Southwest             </div>`)[0];
+                popup_697240d5e5aad39a60870742d49c2615.setContent(html_fa9638c8958ea7f399199762f58819fe);
+            
+        
+
+        marker_c6ac610946c21cdb360706a8d1632a75.bindPopup(popup_697240d5e5aad39a60870742d49c2615)
+        ;
+
+        
+    
+    
+                marker_c6ac610946c21cdb360706a8d1632a75.setIcon(icon_f4ddc72825377b90b19a18cfefb5b556);
+            
+    
+            var marker_eca14ed77829177d90696175be6761be = L.marker(
+                [34.0455, -118.2452],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_fdc8403a315f0630347d147881db9d8c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5a6b6b2cc7493db390d1422d4beab40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b394110dcecc46bb480aa4ba70d0dbaa = $(`<div id="html_b394110dcecc46bb480aa4ba70d0dbaa" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-08-02 23:30:00<br>             Location: WALL, Central             </div>`)[0];
+                popup_c5a6b6b2cc7493db390d1422d4beab40.setContent(html_b394110dcecc46bb480aa4ba70d0dbaa);
+            
+        
+
+        marker_eca14ed77829177d90696175be6761be.bindPopup(popup_c5a6b6b2cc7493db390d1422d4beab40)
+        ;
+
+        
+    
+    
+                marker_eca14ed77829177d90696175be6761be.setIcon(icon_fdc8403a315f0630347d147881db9d8c);
+            
+    
+            var marker_105b102b73552066c739e5527a33d200 = L.marker(
+                [34.1938, -118.5622],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_4aed4019398645aec561af62b8febd48 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f1126bc17f05682743582c9b8f7389f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8fe1ca1f793313c13689fd913dad9a2c = $(`<div id="html_8fe1ca1f793313c13689fd913dad9a2c" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-08-09 22:30:00<br>             Location: CORBIN, Topanga             </div>`)[0];
+                popup_4f1126bc17f05682743582c9b8f7389f.setContent(html_8fe1ca1f793313c13689fd913dad9a2c);
+            
+        
+
+        marker_105b102b73552066c739e5527a33d200.bindPopup(popup_4f1126bc17f05682743582c9b8f7389f)
+        ;
+
+        
+    
+    
+                marker_105b102b73552066c739e5527a33d200.setIcon(icon_4aed4019398645aec561af62b8febd48);
+            
+    
+            var marker_7a8927943ce2f18621cb39c99168808f = L.marker(
+                [34.0523, -118.2688],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_9168b28d8d12bc6bbee4b6dd8e236034 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c2dd7b7688a96824b155836059a05632 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f75a4a6cb6e2b4a0213969e4a0c1fff4 = $(`<div id="html_f75a4a6cb6e2b4a0213969e4a0c1fff4" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-08-19 12:45:00<br>             Location: 700    COLUMBIA                     AV, Rampart             </div>`)[0];
+                popup_c2dd7b7688a96824b155836059a05632.setContent(html_f75a4a6cb6e2b4a0213969e4a0c1fff4);
+            
+        
+
+        marker_7a8927943ce2f18621cb39c99168808f.bindPopup(popup_c2dd7b7688a96824b155836059a05632)
+        ;
+
+        
+    
+    
+                marker_7a8927943ce2f18621cb39c99168808f.setIcon(icon_9168b28d8d12bc6bbee4b6dd8e236034);
+            
+    
+            var marker_c240b323f5fe16b11d2a5eebccda92f1 = L.marker(
+                [34.1016, -118.3361],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_4325501e1c0a59f3156d8c55cf33163c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3e67edfcae283de91f2eab22e414e54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ab0ba68a0f8d7686f7d82a09eb68e65 = $(`<div id="html_6ab0ba68a0f8d7686f7d82a09eb68e65" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-09-07 23:00:00<br>             Location: LAS PALMAS, Hollywood             </div>`)[0];
+                popup_d3e67edfcae283de91f2eab22e414e54.setContent(html_6ab0ba68a0f8d7686f7d82a09eb68e65);
+            
+        
+
+        marker_c240b323f5fe16b11d2a5eebccda92f1.bindPopup(popup_d3e67edfcae283de91f2eab22e414e54)
+        ;
+
+        
+    
+    
+                marker_c240b323f5fe16b11d2a5eebccda92f1.setIcon(icon_4325501e1c0a59f3156d8c55cf33163c);
+            
+    
+            var marker_757234a9297da40507463f2a87c542df = L.marker(
+                [34.2429, -118.4269],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_b9afdc501588504c7c85ce92d966fc19 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5614bc787139b6e7f74f10c0c91fed47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc3d4bad42a325e8e927d4e6f9b66829 = $(`<div id="html_dc3d4bad42a325e8e927d4e6f9b66829" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-09-22 02:00:00<br>             Location: ARLETA, Mission             </div>`)[0];
+                popup_5614bc787139b6e7f74f10c0c91fed47.setContent(html_dc3d4bad42a325e8e927d4e6f9b66829);
+            
+        
+
+        marker_757234a9297da40507463f2a87c542df.bindPopup(popup_5614bc787139b6e7f74f10c0c91fed47)
+        ;
+
+        
+    
+    
+                marker_757234a9297da40507463f2a87c542df.setIcon(icon_b9afdc501588504c7c85ce92d966fc19);
+            
+    
+            var marker_39df1437527419df755b38a6ed08b53d = L.marker(
+                [33.78, -118.2624],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_8630671fbb59f03169b8b9170e7f0d51 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b28217d6ff3bed78b341544cbb7d0260 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afab1212e49e25b87101aa7ef70d7edb = $(`<div id="html_afab1212e49e25b87101aa7ef70d7edb" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-10-04 22:05:00<br>             Location: ANAHEIM                      ST, Harbor             </div>`)[0];
+                popup_b28217d6ff3bed78b341544cbb7d0260.setContent(html_afab1212e49e25b87101aa7ef70d7edb);
+            
+        
+
+        marker_39df1437527419df755b38a6ed08b53d.bindPopup(popup_b28217d6ff3bed78b341544cbb7d0260)
+        ;
+
+        
+    
+    
+                marker_39df1437527419df755b38a6ed08b53d.setIcon(icon_8630671fbb59f03169b8b9170e7f0d51);
+            
+    
+            var marker_b910b289d089f70469911c9d277d47e9 = L.marker(
+                [34.0527, -118.3176],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_8b5ff161014f6811f65384eecdb9aafb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_06413e994a05a67832cefad2822f3da5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b7d81ef1c7c74597cd804c01e473e159 = $(`<div id="html_b7d81ef1c7c74597cd804c01e473e159" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-10-05 09:30:00<br>             Location: 900    3RD                          AV, Olympic             </div>`)[0];
+                popup_06413e994a05a67832cefad2822f3da5.setContent(html_b7d81ef1c7c74597cd804c01e473e159);
+            
+        
+
+        marker_b910b289d089f70469911c9d277d47e9.bindPopup(popup_06413e994a05a67832cefad2822f3da5)
+        ;
+
+        
+    
+    
+                marker_b910b289d089f70469911c9d277d47e9.setIcon(icon_8b5ff161014f6811f65384eecdb9aafb);
+            
+    
+            var marker_77e26d8efc508ba25403a8631fd5e910 = L.marker(
+                [34.1837, -118.4422],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_9224715534096568617dfa5076390114 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2254392d50796f21e514b53627c7e811 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44f870c6e77ace9e43834fd616ff47b0 = $(`<div id="html_44f870c6e77ace9e43834fd616ff47b0" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-10-13 14:30:00<br>             Location: 14400    ERWIN                        ST, Van Nuys             </div>`)[0];
+                popup_2254392d50796f21e514b53627c7e811.setContent(html_44f870c6e77ace9e43834fd616ff47b0);
+            
+        
+
+        marker_77e26d8efc508ba25403a8631fd5e910.bindPopup(popup_2254392d50796f21e514b53627c7e811)
+        ;
+
+        
+    
+    
+                marker_77e26d8efc508ba25403a8631fd5e910.setIcon(icon_9224715534096568617dfa5076390114);
+            
+    
+            var marker_5afd80f77205825059028db0efb04daa = L.marker(
+                [34.0514, -118.2743],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_2574fd78762c240de938a753946e17c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a6805ad12d7b32179c46f5a9de5396fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67f7f9f784e07b34bdfc55963deb1b0a = $(`<div id="html_67f7f9f784e07b34bdfc55963deb1b0a" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-10-16 08:50:00<br>             Location: BEACON                       ST, Rampart             </div>`)[0];
+                popup_a6805ad12d7b32179c46f5a9de5396fb.setContent(html_67f7f9f784e07b34bdfc55963deb1b0a);
+            
+        
+
+        marker_5afd80f77205825059028db0efb04daa.bindPopup(popup_a6805ad12d7b32179c46f5a9de5396fb)
+        ;
+
+        
+    
+    
+                marker_5afd80f77205825059028db0efb04daa.setIcon(icon_2574fd78762c240de938a753946e17c2);
+            
+    
+            var marker_917ccd671f06150d4f69abfa4d1d8871 = L.marker(
+                [33.9427, -118.4052],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_db40fe67f00b6f5ac4d3c3ddbe309c27 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e4c5635a126991094e94e4735a965f85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8fcae1fad64bd7813b2ae24c860594b4 = $(`<div id="html_8fcae1fad64bd7813b2ae24c860594b4" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-10-28 00:15:00<br>             Location: 500    WORLD WAY, Pacific             </div>`)[0];
+                popup_e4c5635a126991094e94e4735a965f85.setContent(html_8fcae1fad64bd7813b2ae24c860594b4);
+            
+        
+
+        marker_917ccd671f06150d4f69abfa4d1d8871.bindPopup(popup_e4c5635a126991094e94e4735a965f85)
+        ;
+
+        
+    
+    
+                marker_917ccd671f06150d4f69abfa4d1d8871.setIcon(icon_db40fe67f00b6f5ac4d3c3ddbe309c27);
+            
+    
+            var marker_841018ffdf1d11523da9a60e029ab209 = L.marker(
+                [34.0718, -118.2169],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_c63fbc4d637358e6cdd0bb45ec0cb7e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_154785d94ea62718c178eb79b41bcf54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bfc78eb201a53931c086bc0e232fd4e5 = $(`<div id="html_bfc78eb201a53931c086bc0e232fd4e5" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-11-05 18:45:00<br>             Location: MANITOU, Hollenbeck             </div>`)[0];
+                popup_154785d94ea62718c178eb79b41bcf54.setContent(html_bfc78eb201a53931c086bc0e232fd4e5);
+            
+        
+
+        marker_841018ffdf1d11523da9a60e029ab209.bindPopup(popup_154785d94ea62718c178eb79b41bcf54)
+        ;
+
+        
+    
+    
+                marker_841018ffdf1d11523da9a60e029ab209.setIcon(icon_c63fbc4d637358e6cdd0bb45ec0cb7e4);
+            
+    
+            var marker_b90bcb1eeacc65c09527c09920388151 = L.marker(
+                [34.0531, -118.3941],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_25a5edcbf592b21a29246c0ecd199200 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bc45c836c2fb1fec2a9d7699380b0bc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_455318c413376475fa8dda1bdfe1e2e6 = $(`<div id="html_455318c413376475fa8dda1bdfe1e2e6" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-12-28 08:45:00<br>             Location: PICO, West LA             </div>`)[0];
+                popup_bc45c836c2fb1fec2a9d7699380b0bc4.setContent(html_455318c413376475fa8dda1bdfe1e2e6);
+            
+        
+
+        marker_b90bcb1eeacc65c09527c09920388151.bindPopup(popup_bc45c836c2fb1fec2a9d7699380b0bc4)
+        ;
+
+        
+    
+    
+                marker_b90bcb1eeacc65c09527c09920388151.setIcon(icon_25a5edcbf592b21a29246c0ecd199200);
+            
+    
+            var marker_8bf9f8aca67c0f1ed2fb1301a466a8b8 = L.marker(
+                [34.0385, -118.3724],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_1c1ed84f40e81c3cf1eb5cb61d9a0ae2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dfe03750bf81b5b04d390bba70d54205 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_701f7fc2f52812174c56d8e296c865e9 = $(`<div id="html_701f7fc2f52812174c56d8e296c865e9" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2021-12-28 21:10:00<br>             Location: KAISER                       WY, Wilshire             </div>`)[0];
+                popup_dfe03750bf81b5b04d390bba70d54205.setContent(html_701f7fc2f52812174c56d8e296c865e9);
+            
+        
+
+        marker_8bf9f8aca67c0f1ed2fb1301a466a8b8.bindPopup(popup_dfe03750bf81b5b04d390bba70d54205)
+        ;
+
+        
+    
+    
+                marker_8bf9f8aca67c0f1ed2fb1301a466a8b8.setIcon(icon_1c1ed84f40e81c3cf1eb5cb61d9a0ae2);
+            
+    
+            var marker_f91dce2a0c9c3520fab409fec6cae3cc = L.marker(
+                [34.192, -118.5612],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_52e2245c4e546819684c7f0c11d2c513 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8fe4769be27f00a892fa464a5251fe5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6265202f4468c3ecce960332618fa0d = $(`<div id="html_f6265202f4468c3ecce960332618fa0d" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-01-11 17:00:00<br>             Location: 6700    BOTHWELL                     RD, West Valley             </div>`)[0];
+                popup_8fe4769be27f00a892fa464a5251fe5b.setContent(html_f6265202f4468c3ecce960332618fa0d);
+            
+        
+
+        marker_f91dce2a0c9c3520fab409fec6cae3cc.bindPopup(popup_8fe4769be27f00a892fa464a5251fe5b)
+        ;
+
+        
+    
+    
+                marker_f91dce2a0c9c3520fab409fec6cae3cc.setIcon(icon_52e2245c4e546819684c7f0c11d2c513);
+            
+    
+            var marker_4ad6f8ce356c4c2b1bb56c3a95e35eba = L.marker(
+                [34.1362, -118.342],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_749f66e7e634e930b782969ae80acaf3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e05948191e51e902bfab85d008b9e9f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3c875d9179874f2d757220c401e4f5d = $(`<div id="html_f3c875d9179874f2d757220c401e4f5d" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-01-19 00:15:00<br>             Location: 3600    BARHAM                       BL, N Hollywood             </div>`)[0];
+                popup_e05948191e51e902bfab85d008b9e9f3.setContent(html_f3c875d9179874f2d757220c401e4f5d);
+            
+        
+
+        marker_4ad6f8ce356c4c2b1bb56c3a95e35eba.bindPopup(popup_e05948191e51e902bfab85d008b9e9f3)
+        ;
+
+        
+    
+    
+                marker_4ad6f8ce356c4c2b1bb56c3a95e35eba.setIcon(icon_749f66e7e634e930b782969ae80acaf3);
+            
+    
+            var marker_72f6adf83856e4fb4fb4a9737e394587 = L.marker(
+                [33.9708, -118.2783],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_b5e7e89bf56dc3cdedb2aff5d6e5d038 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8006cf4ad21487a6d1e16aff56017b8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_811246027e16f9875f0e66a0a4a3ff0e = $(`<div id="html_811246027e16f9875f0e66a0a4a3ff0e" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-01-20 06:50:00<br>             Location: 7600 S  BROADWAY, 77th Street             </div>`)[0];
+                popup_8006cf4ad21487a6d1e16aff56017b8e.setContent(html_811246027e16f9875f0e66a0a4a3ff0e);
+            
+        
+
+        marker_72f6adf83856e4fb4fb4a9737e394587.bindPopup(popup_8006cf4ad21487a6d1e16aff56017b8e)
+        ;
+
+        
+    
+    
+                marker_72f6adf83856e4fb4fb4a9737e394587.setIcon(icon_b5e7e89bf56dc3cdedb2aff5d6e5d038);
+            
+    
+            var marker_911fa5f0411082b427708eb2c83799cf = L.marker(
+                [34.0473, -118.2916],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_43188cfe8adbfae2a2e4566a7f479104 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6173ee9600e0895a1ec6a3b402268bc7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_555aa47d7dc1eff15e0bdfb551b59111 = $(`<div id="html_555aa47d7dc1eff15e0bdfb551b59111" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-02-18 15:55:00<br>             Location: VERMONT, Olympic             </div>`)[0];
+                popup_6173ee9600e0895a1ec6a3b402268bc7.setContent(html_555aa47d7dc1eff15e0bdfb551b59111);
+            
+        
+
+        marker_911fa5f0411082b427708eb2c83799cf.bindPopup(popup_6173ee9600e0895a1ec6a3b402268bc7)
+        ;
+
+        
+    
+    
+                marker_911fa5f0411082b427708eb2c83799cf.setIcon(icon_43188cfe8adbfae2a2e4566a7f479104);
+            
+    
+            var marker_6510fa2d72d12744017a9e5f09a9b226 = L.marker(
+                [34.1512, -118.3864],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_bf2cc18d7903766bc30637c14f752deb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1caa4a834cdb754a8d4ebc376a9507fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b114202edf0dc4f0614377a37f716702 = $(`<div id="html_b114202edf0dc4f0614377a37f716702" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-03-02 14:10:00<br>             Location: VENTURA                      FY, N Hollywood             </div>`)[0];
+                popup_1caa4a834cdb754a8d4ebc376a9507fa.setContent(html_b114202edf0dc4f0614377a37f716702);
+            
+        
+
+        marker_6510fa2d72d12744017a9e5f09a9b226.bindPopup(popup_1caa4a834cdb754a8d4ebc376a9507fa)
+        ;
+
+        
+    
+    
+                marker_6510fa2d72d12744017a9e5f09a9b226.setIcon(icon_bf2cc18d7903766bc30637c14f752deb);
+            
+    
+            var marker_08b76eacddd82d26fa4dc7c5a12d2cbe = L.marker(
+                [34.2323, -118.5623],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_40f7f278bc6537e914f18bda69c1d520 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_45763a0774a315aa1ff025a9f89cee4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_821610cbb43bbac1bb8dcf5e9be85047 = $(`<div id="html_821610cbb43bbac1bb8dcf5e9be85047" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-03-14 17:10:00<br>             Location: 8900    CORBIN                       AV, Devonshire             </div>`)[0];
+                popup_45763a0774a315aa1ff025a9f89cee4d.setContent(html_821610cbb43bbac1bb8dcf5e9be85047);
+            
+        
+
+        marker_08b76eacddd82d26fa4dc7c5a12d2cbe.bindPopup(popup_45763a0774a315aa1ff025a9f89cee4d)
+        ;
+
+        
+    
+    
+                marker_08b76eacddd82d26fa4dc7c5a12d2cbe.setIcon(icon_40f7f278bc6537e914f18bda69c1d520);
+            
+    
+            var marker_e314fda00845dfc48b45be2533a28319 = L.marker(
+                [33.9455, -118.4006],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_9dd2cd74aba8a409f497b79f9e213ecd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2b308e6dd6f9d5a8bc21b80514ebbb6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_167856a0773668f4de3d4adc39fbc6b1 = $(`<div id="html_167856a0773668f4de3d4adc39fbc6b1" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-03-16 23:55:00<br>             Location: 00    WORLD                        WY, Pacific             </div>`)[0];
+                popup_d2b308e6dd6f9d5a8bc21b80514ebbb6.setContent(html_167856a0773668f4de3d4adc39fbc6b1);
+            
+        
+
+        marker_e314fda00845dfc48b45be2533a28319.bindPopup(popup_d2b308e6dd6f9d5a8bc21b80514ebbb6)
+        ;
+
+        
+    
+    
+                marker_e314fda00845dfc48b45be2533a28319.setIcon(icon_9dd2cd74aba8a409f497b79f9e213ecd);
+            
+    
+            var marker_8111c35ddadd3183a74619c93d4792a1 = L.marker(
+                [34.2529, -118.4112],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_f2fd75c723f368ee33e8b9de736614c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8717f2e1ba2f14fffaef3d3f1aa19f9d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_542612bb4fea873f08e8a11a29e5d113 = $(`<div id="html_542612bb4fea873f08e8a11a29e5d113" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-04-30 20:50:00<br>             Location: EL DORADO, Foothill             </div>`)[0];
+                popup_8717f2e1ba2f14fffaef3d3f1aa19f9d.setContent(html_542612bb4fea873f08e8a11a29e5d113);
+            
+        
+
+        marker_8111c35ddadd3183a74619c93d4792a1.bindPopup(popup_8717f2e1ba2f14fffaef3d3f1aa19f9d)
+        ;
+
+        
+    
+    
+                marker_8111c35ddadd3183a74619c93d4792a1.setIcon(icon_f2fd75c723f368ee33e8b9de736614c1);
+            
+    
+            var marker_965b142fa470b0a8c1e5d7d50d677bc4 = L.marker(
+                [33.9932, -118.3204],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_9f034b1d9dd0c3955a1a167c78a73ba2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_80ff0051995db32def3cde3a36eee7fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_035b2502349942c756c3f066ec726e66 = $(`<div id="html_035b2502349942c756c3f066ec726e66" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-06-08 14:45:00<br>             Location: 2500 W  54TH                         ST, 77th Street             </div>`)[0];
+                popup_80ff0051995db32def3cde3a36eee7fe.setContent(html_035b2502349942c756c3f066ec726e66);
+            
+        
+
+        marker_965b142fa470b0a8c1e5d7d50d677bc4.bindPopup(popup_80ff0051995db32def3cde3a36eee7fe)
+        ;
+
+        
+    
+    
+                marker_965b142fa470b0a8c1e5d7d50d677bc4.setIcon(icon_9f034b1d9dd0c3955a1a167c78a73ba2);
+            
+    
+            var marker_98fe8062723d72f74748a3e455e9eb05 = L.marker(
+                [34.248, -118.409],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_33abca52dd67bbddd8fc7ab3dfe55926 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_df0159ef4460545137c1d73b0c36ef22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c99f926275ad65d4d670184f6bc4249c = $(`<div id="html_c99f926275ad65d4d670184f6bc4249c" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-07-27 19:00:00<br>             Location: TELFAIR, Foothill             </div>`)[0];
+                popup_df0159ef4460545137c1d73b0c36ef22.setContent(html_c99f926275ad65d4d670184f6bc4249c);
+            
+        
+
+        marker_98fe8062723d72f74748a3e455e9eb05.bindPopup(popup_df0159ef4460545137c1d73b0c36ef22)
+        ;
+
+        
+    
+    
+                marker_98fe8062723d72f74748a3e455e9eb05.setIcon(icon_33abca52dd67bbddd8fc7ab3dfe55926);
+            
+    
+            var marker_ae6ce8e54caeb9ed1e2f2f098993b405 = L.marker(
+                [34.0246, -118.2772],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_7f00e96e3dc4a0a2c8e9252d315f690a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a4989af7074566b16a61768d330e25e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_936598442b550a7b0462dceab7910423 = $(`<div id="html_936598442b550a7b0462dceab7910423" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-08-16 16:45:00<br>             Location: 3400 W  3RD                          ST, Southwest             </div>`)[0];
+                popup_a4989af7074566b16a61768d330e25e7.setContent(html_936598442b550a7b0462dceab7910423);
+            
+        
+
+        marker_ae6ce8e54caeb9ed1e2f2f098993b405.bindPopup(popup_a4989af7074566b16a61768d330e25e7)
+        ;
+
+        
+    
+    
+                marker_ae6ce8e54caeb9ed1e2f2f098993b405.setIcon(icon_7f00e96e3dc4a0a2c8e9252d315f690a);
+            
+    
+            var marker_17a2d580ca32d1241782d8a47b9c0763 = L.marker(
+                [34.2542, -118.4095],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_effe15785e9edaef884e21a0ba3f99e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7600ec309ed809a17f68f0c3c9dd6ea3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74df375fa41a09669bbcb4a15c5b7b2d = $(`<div id="html_74df375fa41a09669bbcb4a15c5b7b2d" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-09-07 16:30:00<br>             Location: 12700    OSBORNE                      ST, Foothill             </div>`)[0];
+                popup_7600ec309ed809a17f68f0c3c9dd6ea3.setContent(html_74df375fa41a09669bbcb4a15c5b7b2d);
+            
+        
+
+        marker_17a2d580ca32d1241782d8a47b9c0763.bindPopup(popup_7600ec309ed809a17f68f0c3c9dd6ea3)
+        ;
+
+        
+    
+    
+                marker_17a2d580ca32d1241782d8a47b9c0763.setIcon(icon_effe15785e9edaef884e21a0ba3f99e8);
+            
+    
+            var marker_c733628c1a719230d9d886765582dc09 = L.marker(
+                [34.0599, -118.2656],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_e4e2b4e92ef50dd64f9b748ed0de2b6d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f1359bcaf6ccf137f241f997f5377a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9b9f33d4b93b6b2e4e026e4aaf324b4 = $(`<div id="html_c9b9f33d4b93b6b2e4e026e4aaf324b4" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-09-20 22:45:00<br>             Location: 3RD                          ST, Rampart             </div>`)[0];
+                popup_2f1359bcaf6ccf137f241f997f5377a1.setContent(html_c9b9f33d4b93b6b2e4e026e4aaf324b4);
+            
+        
+
+        marker_c733628c1a719230d9d886765582dc09.bindPopup(popup_2f1359bcaf6ccf137f241f997f5377a1)
+        ;
+
+        
+    
+    
+                marker_c733628c1a719230d9d886765582dc09.setIcon(icon_e4e2b4e92ef50dd64f9b748ed0de2b6d);
+            
+    
+            var marker_bdb5ef670b24073c2ae471a13fabadcb = L.marker(
+                [33.9727, -118.285],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_feead6ba02268b075f54489636a2a663 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0479e375ebbd1983b60ddc113b833555 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c74e2a4171591251fa20a7b4d292447 = $(`<div id="html_1c74e2a4171591251fa20a7b4d292447" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-09-24 20:21:00<br>             Location: DENVER, 77th Street             </div>`)[0];
+                popup_0479e375ebbd1983b60ddc113b833555.setContent(html_1c74e2a4171591251fa20a7b4d292447);
+            
+        
+
+        marker_bdb5ef670b24073c2ae471a13fabadcb.bindPopup(popup_0479e375ebbd1983b60ddc113b833555)
+        ;
+
+        
+    
+    
+                marker_bdb5ef670b24073c2ae471a13fabadcb.setIcon(icon_feead6ba02268b075f54489636a2a663);
+            
+    
+            var marker_bbd33e316243d44a364a4be34038a232 = L.marker(
+                [34.2649, -118.5198],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_080d2d19c936414106fc03bab6e49952 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22377ce0c66c7e72effda0c13bb06f5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eebefe89b361a96658f7ee3531b92dea = $(`<div id="html_eebefe89b361a96658f7ee3531b92dea" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-10-13 17:30:00<br>             Location: CHATSWORTH, Devonshire             </div>`)[0];
+                popup_22377ce0c66c7e72effda0c13bb06f5b.setContent(html_eebefe89b361a96658f7ee3531b92dea);
+            
+        
+
+        marker_bbd33e316243d44a364a4be34038a232.bindPopup(popup_22377ce0c66c7e72effda0c13bb06f5b)
+        ;
+
+        
+    
+    
+                marker_bbd33e316243d44a364a4be34038a232.setIcon(icon_080d2d19c936414106fc03bab6e49952);
+            
+    
+            var marker_5be4b77bfce8789dc2e94c525d83a391 = L.marker(
+                [34.1722, -118.3848],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_c660ceaafcc2c9929107113c561b35d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d63e8a7280f98abf195acea08cb36923 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a34d99f2d2ae28527fd6d99b3dc62bf = $(`<div id="html_0a34d99f2d2ae28527fd6d99b3dc62bf" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-10-26 19:30:00<br>             Location: 11600    BURBANK                      BL, N Hollywood             </div>`)[0];
+                popup_d63e8a7280f98abf195acea08cb36923.setContent(html_0a34d99f2d2ae28527fd6d99b3dc62bf);
+            
+        
+
+        marker_5be4b77bfce8789dc2e94c525d83a391.bindPopup(popup_d63e8a7280f98abf195acea08cb36923)
+        ;
+
+        
+    
+    
+                marker_5be4b77bfce8789dc2e94c525d83a391.setIcon(icon_c660ceaafcc2c9929107113c561b35d1);
+            
+    
+            var marker_9860a2eeb398511b08a2a99d29e70165 = L.marker(
+                [34.069, -118.3104],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_3634772cdbc49437d82c8db110b612cf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_832d0cca23bdb4848736ffea1f14eac7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5683db2a9a4c0bcd39f03617573c414 = $(`<div id="html_d5683db2a9a4c0bcd39f03617573c414" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-11-11 04:15:00<br>             Location: MANHATTAN, Olympic             </div>`)[0];
+                popup_832d0cca23bdb4848736ffea1f14eac7.setContent(html_d5683db2a9a4c0bcd39f03617573c414);
+            
+        
+
+        marker_9860a2eeb398511b08a2a99d29e70165.bindPopup(popup_832d0cca23bdb4848736ffea1f14eac7)
+        ;
+
+        
+    
+    
+                marker_9860a2eeb398511b08a2a99d29e70165.setIcon(icon_3634772cdbc49437d82c8db110b612cf);
+            
+    
+            var marker_33ddaef047a9e57b07a35aaf1de881d0 = L.marker(
+                [34.0337, -118.2915],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_e11c0a54caa0676c11fa69cc4dff1037 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8ea7a82ff02c8360d1a685cd654c7a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36689dd24859030b405a2695f9dd3672 = $(`<div id="html_36689dd24859030b405a2695f9dd3672" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-11-11 17:15:00<br>             Location: 25TH, Southwest             </div>`)[0];
+                popup_b8ea7a82ff02c8360d1a685cd654c7a8.setContent(html_36689dd24859030b405a2695f9dd3672);
+            
+        
+
+        marker_33ddaef047a9e57b07a35aaf1de881d0.bindPopup(popup_b8ea7a82ff02c8360d1a685cd654c7a8)
+        ;
+
+        
+    
+    
+                marker_33ddaef047a9e57b07a35aaf1de881d0.setIcon(icon_e11c0a54caa0676c11fa69cc4dff1037);
+            
+    
+            var marker_62920f4a2f838de8bc6cee1151b71e42 = L.marker(
+                [34.1948, -118.5228],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_af3cff26c7ea7680af2a4619e183dbc6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6fdb921a535a4c43adcea4a12bb2e8b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33bf4bebd247060ef9c85204f9158e9b = $(`<div id="html_33bf4bebd247060ef9c85204f9158e9b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-11-29 07:00:00<br>             Location: 17900    HARTLAND                     ST, West Valley             </div>`)[0];
+                popup_6fdb921a535a4c43adcea4a12bb2e8b6.setContent(html_33bf4bebd247060ef9c85204f9158e9b);
+            
+        
+
+        marker_62920f4a2f838de8bc6cee1151b71e42.bindPopup(popup_6fdb921a535a4c43adcea4a12bb2e8b6)
+        ;
+
+        
+    
+    
+                marker_62920f4a2f838de8bc6cee1151b71e42.setIcon(icon_af3cff26c7ea7680af2a4619e183dbc6);
+            
+    
+            var marker_993ada210dbd5c07a45714683185b3fe = L.marker(
+                [33.9806, -118.2849],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_84c7a9b2b0c23af3347572223053de76 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04ecd05b47d8a7f0d1add274db3bc263 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c9cea120074036bf21c70423de35ad8 = $(`<div id="html_9c9cea120074036bf21c70423de35ad8" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-12-04 02:40:00<br>             Location: ESTRELLA                     AV, 77th Street             </div>`)[0];
+                popup_04ecd05b47d8a7f0d1add274db3bc263.setContent(html_9c9cea120074036bf21c70423de35ad8);
+            
+        
+
+        marker_993ada210dbd5c07a45714683185b3fe.bindPopup(popup_04ecd05b47d8a7f0d1add274db3bc263)
+        ;
+
+        
+    
+    
+                marker_993ada210dbd5c07a45714683185b3fe.setIcon(icon_84c7a9b2b0c23af3347572223053de76);
+            
+    
+            var marker_7995e39bb227b3e95da8276fe4a424af = L.marker(
+                [33.9857, -118.2628],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_26630718928a71aea936acf4de75491c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_332f05f89114c0fd077382ab82c7edf3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17ef6edf4d7a85adc0ad8010b25ca557 = $(`<div id="html_17ef6edf4d7a85adc0ad8010b25ca557" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2022-12-26 19:10:00<br>             Location: OLIVE, Newton             </div>`)[0];
+                popup_332f05f89114c0fd077382ab82c7edf3.setContent(html_17ef6edf4d7a85adc0ad8010b25ca557);
+            
+        
+
+        marker_7995e39bb227b3e95da8276fe4a424af.bindPopup(popup_332f05f89114c0fd077382ab82c7edf3)
+        ;
+
+        
+    
+    
+                marker_7995e39bb227b3e95da8276fe4a424af.setIcon(icon_26630718928a71aea936acf4de75491c);
+            
+    
+            var marker_fa416e84a7f0a1ef641204a11426cdb4 = L.marker(
+                [34.1975, -118.5263],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_ebbcaf87874e6f73e1f009f948b4b022 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c441653eabcad033f2a72ed5fe64dfc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_499bf3181f06352df4e35385d13063fa = $(`<div id="html_499bf3181f06352df4e35385d13063fa" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-01-10 17:45:00<br>             Location: 7000    HESPERIA                     AV, West Valley             </div>`)[0];
+                popup_3c441653eabcad033f2a72ed5fe64dfc.setContent(html_499bf3181f06352df4e35385d13063fa);
+            
+        
+
+        marker_fa416e84a7f0a1ef641204a11426cdb4.bindPopup(popup_3c441653eabcad033f2a72ed5fe64dfc)
+        ;
+
+        
+    
+    
+                marker_fa416e84a7f0a1ef641204a11426cdb4.setIcon(icon_ebbcaf87874e6f73e1f009f948b4b022);
+            
+    
+            var marker_917df6090b1042759ffc0af6fdbb895b = L.marker(
+                [34.0543, -118.2258],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_27459f05578ba4fdeb6a7d4f4b531b4d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_01743d116dc2dcd946dc4eed8e227d99 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae8de7d7d93cd1953b7964049bc36848 = $(`<div id="html_ae8de7d7d93cd1953b7964049bc36848" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-01-15 09:50:00<br>             Location: N  MISSION                      RD, Hollenbeck             </div>`)[0];
+                popup_01743d116dc2dcd946dc4eed8e227d99.setContent(html_ae8de7d7d93cd1953b7964049bc36848);
+            
+        
+
+        marker_917df6090b1042759ffc0af6fdbb895b.bindPopup(popup_01743d116dc2dcd946dc4eed8e227d99)
+        ;
+
+        
+    
+    
+                marker_917df6090b1042759ffc0af6fdbb895b.setIcon(icon_27459f05578ba4fdeb6a7d4f4b531b4d);
+            
+    
+            var marker_0f07427dac434eee4188ee668ebd18e8 = L.marker(
+                [34.0549, -118.2426],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_8111875fe67cbc08adffde23908e1f4f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d3cfab9b74dcc20366799c421a4e2a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_409bb12766dc76f634e796d7499ba1dd = $(`<div id="html_409bb12766dc76f634e796d7499ba1dd" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-01-25 09:00:00<br>             Location: 200 W  TEMPLE                       ST, Central             </div>`)[0];
+                popup_3d3cfab9b74dcc20366799c421a4e2a3.setContent(html_409bb12766dc76f634e796d7499ba1dd);
+            
+        
+
+        marker_0f07427dac434eee4188ee668ebd18e8.bindPopup(popup_3d3cfab9b74dcc20366799c421a4e2a3)
+        ;
+
+        
+    
+    
+                marker_0f07427dac434eee4188ee668ebd18e8.setIcon(icon_8111875fe67cbc08adffde23908e1f4f);
+            
+    
+            var marker_f8b7f5012e065ffd6be85e7cb9842da3 = L.marker(
+                [33.7352, -118.2879],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_fc4d72667f09666927231b1a645205bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7073cd8674416f35b40d1735d7d20da0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34de625730dc7538fa04c5b0ff6ba2db = $(`<div id="html_34de625730dc7538fa04c5b0ff6ba2db" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-01-25 15:00:00<br>             Location: PACIFIC                      AV, Harbor             </div>`)[0];
+                popup_7073cd8674416f35b40d1735d7d20da0.setContent(html_34de625730dc7538fa04c5b0ff6ba2db);
+            
+        
+
+        marker_f8b7f5012e065ffd6be85e7cb9842da3.bindPopup(popup_7073cd8674416f35b40d1735d7d20da0)
+        ;
+
+        
+    
+    
+                marker_f8b7f5012e065ffd6be85e7cb9842da3.setIcon(icon_fc4d72667f09666927231b1a645205bd);
+            
+    
+            var marker_c4944385f914b19b0bfdb780838a793a = L.marker(
+                [34.0146, -118.3328],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_8fff3294a0b134cf90a3da15013794ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e6be2024b86af3a3d67cf63ae95bcc86 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_271eaa506e32538c210ad2240d22a639 = $(`<div id="html_271eaa506e32538c210ad2240d22a639" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-02-12 04:00:00<br>             Location: NORTON, Southwest             </div>`)[0];
+                popup_e6be2024b86af3a3d67cf63ae95bcc86.setContent(html_271eaa506e32538c210ad2240d22a639);
+            
+        
+
+        marker_c4944385f914b19b0bfdb780838a793a.bindPopup(popup_e6be2024b86af3a3d67cf63ae95bcc86)
+        ;
+
+        
+    
+    
+                marker_c4944385f914b19b0bfdb780838a793a.setIcon(icon_8fff3294a0b134cf90a3da15013794ae);
+            
+    
+            var marker_bb5f5aec8c844a31845ff98c6f51d7ad = L.marker(
+                [34.0099, -118.3089],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_36767f4fdebae4ea6a15d8bb4e282db7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_534eee17f2f1bcd57005165be3243927 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67eec2d6b35c0c6961bb9f7166936dc6 = $(`<div id="html_67eec2d6b35c0c6961bb9f7166936dc6" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-03-07 08:00:00<br>             Location: 4100 S  WESTERN                      AV, Southwest             </div>`)[0];
+                popup_534eee17f2f1bcd57005165be3243927.setContent(html_67eec2d6b35c0c6961bb9f7166936dc6);
+            
+        
+
+        marker_bb5f5aec8c844a31845ff98c6f51d7ad.bindPopup(popup_534eee17f2f1bcd57005165be3243927)
+        ;
+
+        
+    
+    
+                marker_bb5f5aec8c844a31845ff98c6f51d7ad.setIcon(icon_36767f4fdebae4ea6a15d8bb4e282db7);
+            
+    
+            var marker_d19af0a5be1ed629b82099774c4707e3 = L.marker(
+                [34.0267, -118.2675],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_18e20abe3a95669031a676923f89ef00 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_142954151cc79fd87a6c40571288afde = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8aca0828942269c25da058c382301a16 = $(`<div id="html_8aca0828942269c25da058c382301a16" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-04-20 06:00:00<br>             Location: MAIN, Newton             </div>`)[0];
+                popup_142954151cc79fd87a6c40571288afde.setContent(html_8aca0828942269c25da058c382301a16);
+            
+        
+
+        marker_d19af0a5be1ed629b82099774c4707e3.bindPopup(popup_142954151cc79fd87a6c40571288afde)
+        ;
+
+        
+    
+    
+                marker_d19af0a5be1ed629b82099774c4707e3.setIcon(icon_18e20abe3a95669031a676923f89ef00);
+            
+    
+            var marker_e27e98e9cc7c0ce748ccf6ff13a150d0 = L.marker(
+                [33.9875, -118.287],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_584d57890cfcf89f9a8a5124ec6fd3e6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7a73ff10a80b43b77be441c07ba460d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fed004edb51eb596fcc0cf6fe7dad5ea = $(`<div id="html_fed004edb51eb596fcc0cf6fe7dad5ea" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-05-11 13:35:00<br>             Location: HOOVER                       BL, 77th Street             </div>`)[0];
+                popup_e7a73ff10a80b43b77be441c07ba460d.setContent(html_fed004edb51eb596fcc0cf6fe7dad5ea);
+            
+        
+
+        marker_e27e98e9cc7c0ce748ccf6ff13a150d0.bindPopup(popup_e7a73ff10a80b43b77be441c07ba460d)
+        ;
+
+        
+    
+    
+                marker_e27e98e9cc7c0ce748ccf6ff13a150d0.setIcon(icon_584d57890cfcf89f9a8a5124ec6fd3e6);
+            
+    
+            var marker_86b6497524108c74d391b6bf44a4dbee = L.marker(
+                [34.1721, -118.4487],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_2342bf201d5a730306f66f838fae855b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5553f4861aadd00ca79438a533012eff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1b888ff2b4fc06a3e2e8dab8c10c297 = $(`<div id="html_a1b888ff2b4fc06a3e2e8dab8c10c297" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-05-15 22:15:00<br>             Location: VAN NUYS, Van Nuys             </div>`)[0];
+                popup_5553f4861aadd00ca79438a533012eff.setContent(html_a1b888ff2b4fc06a3e2e8dab8c10c297);
+            
+        
+
+        marker_86b6497524108c74d391b6bf44a4dbee.bindPopup(popup_5553f4861aadd00ca79438a533012eff)
+        ;
+
+        
+    
+    
+                marker_86b6497524108c74d391b6bf44a4dbee.setIcon(icon_2342bf201d5a730306f66f838fae855b);
+            
+    
+            var marker_a98d392872f6c71bff9db402d8b9c6a0 = L.marker(
+                [34.232, -118.4037],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_32ba0af474d26106b55d2599da997139 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adf833bb1011272ce8f2e2a32e9d4285 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70e230d8e9e026ac971272a4724058ed = $(`<div id="html_70e230d8e9e026ac971272a4724058ed" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-05-19 17:45:00<br>             Location: LAUREL CANYON                BL, Foothill             </div>`)[0];
+                popup_adf833bb1011272ce8f2e2a32e9d4285.setContent(html_70e230d8e9e026ac971272a4724058ed);
+            
+        
+
+        marker_a98d392872f6c71bff9db402d8b9c6a0.bindPopup(popup_adf833bb1011272ce8f2e2a32e9d4285)
+        ;
+
+        
+    
+    
+                marker_a98d392872f6c71bff9db402d8b9c6a0.setIcon(icon_32ba0af474d26106b55d2599da997139);
+            
+    
+            var marker_02ee9947be6deec3a7dddc2b7413b35b = L.marker(
+                [34.0919, -118.3077],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_02f7dc35a1ed936c68d4c4f4ecd1070e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe54fe0ce0b3c89c88eb411b11202323 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_51d6719972f59e5b29b9101a69f6970b = $(`<div id="html_51d6719972f59e5b29b9101a69f6970b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-05-22 19:00:00<br>             Location: 5400    VIRGINIA                     AV, Hollywood             </div>`)[0];
+                popup_fe54fe0ce0b3c89c88eb411b11202323.setContent(html_51d6719972f59e5b29b9101a69f6970b);
+            
+        
+
+        marker_02ee9947be6deec3a7dddc2b7413b35b.bindPopup(popup_fe54fe0ce0b3c89c88eb411b11202323)
+        ;
+
+        
+    
+    
+                marker_02ee9947be6deec3a7dddc2b7413b35b.setIcon(icon_02f7dc35a1ed936c68d4c4f4ecd1070e);
+            
+    
+            var marker_59e74d8d5532988fd83308dfd4638d6a = L.marker(
+                [34.0817, -118.2583],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_4f38bf385c0d5cc7c62fc6f86ff15fca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ac40306e82bea90a704f7399b034d3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac30d4584f14c79d3cde56d8815fe663 = $(`<div id="html_ac30d4584f14c79d3cde56d8815fe663" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-06-12 19:55:00<br>             Location: LAKE SHORE, Northeast             </div>`)[0];
+                popup_4ac40306e82bea90a704f7399b034d3a.setContent(html_ac30d4584f14c79d3cde56d8815fe663);
+            
+        
+
+        marker_59e74d8d5532988fd83308dfd4638d6a.bindPopup(popup_4ac40306e82bea90a704f7399b034d3a)
+        ;
+
+        
+    
+    
+                marker_59e74d8d5532988fd83308dfd4638d6a.setIcon(icon_4f38bf385c0d5cc7c62fc6f86ff15fca);
+            
+    
+            var marker_52c6496ac9651f90b639f994fce62da9 = L.marker(
+                [34.092, -118.3046],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_c02a5713dfae7122a5c8433a3a50d217 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6888558ed6757a5256050a409d805657 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_941cb3aa1fb513e3ca9fd3f03c395c22 = $(`<div id="html_941cb3aa1fb513e3ca9fd3f03c395c22" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-07-25 12:05:00<br>             Location: VIRGINIA                     AV, Hollywood             </div>`)[0];
+                popup_6888558ed6757a5256050a409d805657.setContent(html_941cb3aa1fb513e3ca9fd3f03c395c22);
+            
+        
+
+        marker_52c6496ac9651f90b639f994fce62da9.bindPopup(popup_6888558ed6757a5256050a409d805657)
+        ;
+
+        
+    
+    
+                marker_52c6496ac9651f90b639f994fce62da9.setIcon(icon_c02a5713dfae7122a5c8433a3a50d217);
+            
+    
+            var marker_55f7ce5f4c3b9156e08f1b78afb152b4 = L.marker(
+                [34.04, -118.3008],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_82826b7a613928beb7fc9db52b89c5c3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_df512eaafad37eb0e23885d4403ade0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb889b7665c5b6d6f35e5995c691b62e = $(`<div id="html_bb889b7665c5b6d6f35e5995c691b62e" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-08-10 14:00:00<br>             Location: NORMANDIE, Olympic             </div>`)[0];
+                popup_df512eaafad37eb0e23885d4403ade0a.setContent(html_bb889b7665c5b6d6f35e5995c691b62e);
+            
+        
+
+        marker_55f7ce5f4c3b9156e08f1b78afb152b4.bindPopup(popup_df512eaafad37eb0e23885d4403ade0a)
+        ;
+
+        
+    
+    
+                marker_55f7ce5f4c3b9156e08f1b78afb152b4.setIcon(icon_82826b7a613928beb7fc9db52b89c5c3);
+            
+    
+            var marker_ac090a2d903df67399859bd3a09fa0a5 = L.marker(
+                [34.0394, -118.348],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_9346069f268b528f7661d1649e41d14b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8a209f2d9cf4202d4e4d8a260da1b97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_161074125693bec37d97d6d3ba014a92 = $(`<div id="html_161074125693bec37d97d6d3ba014a92" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-08-17 19:30:00<br>             Location: 20TH                         ST, Wilshire             </div>`)[0];
+                popup_f8a209f2d9cf4202d4e4d8a260da1b97.setContent(html_161074125693bec37d97d6d3ba014a92);
+            
+        
+
+        marker_ac090a2d903df67399859bd3a09fa0a5.bindPopup(popup_f8a209f2d9cf4202d4e4d8a260da1b97)
+        ;
+
+        
+    
+    
+                marker_ac090a2d903df67399859bd3a09fa0a5.setIcon(icon_9346069f268b528f7661d1649e41d14b);
+            
+    
+            var marker_cd161a031f98909368df20a4c1530deb = L.marker(
+                [33.9618, -118.3112],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_213f1483f4e39b36cbde22d22cd1706d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ea56f75cac022717847786aa2ff230f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4679cb10c0b0f48cffb54065b00fee92 = $(`<div id="html_4679cb10c0b0f48cffb54065b00fee92" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-09-19 10:00:00<br>             Location: 84TH                         PL, 77th Street             </div>`)[0];
+                popup_1ea56f75cac022717847786aa2ff230f.setContent(html_4679cb10c0b0f48cffb54065b00fee92);
+            
+        
+
+        marker_cd161a031f98909368df20a4c1530deb.bindPopup(popup_1ea56f75cac022717847786aa2ff230f)
+        ;
+
+        
+    
+    
+                marker_cd161a031f98909368df20a4c1530deb.setIcon(icon_213f1483f4e39b36cbde22d22cd1706d);
+            
+    
+            var marker_b6976c153eb0d2d169a6293d454091b8 = L.marker(
+                [34.0325, -118.3615],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_0b0620d19517f9f7e4b1040ed8245f22 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_af0e555bfb5663968bfc503143e71e18 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d92cb7cdcdb997c579729d3dc0045f68 = $(`<div id="html_d92cb7cdcdb997c579729d3dc0045f68" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-09-20 10:00:00<br>             Location: 2600 S  RIDGELEY                     DR, Southwest             </div>`)[0];
+                popup_af0e555bfb5663968bfc503143e71e18.setContent(html_d92cb7cdcdb997c579729d3dc0045f68);
+            
+        
+
+        marker_b6976c153eb0d2d169a6293d454091b8.bindPopup(popup_af0e555bfb5663968bfc503143e71e18)
+        ;
+
+        
+    
+    
+                marker_b6976c153eb0d2d169a6293d454091b8.setIcon(icon_0b0620d19517f9f7e4b1040ed8245f22);
+            
+    
+            var marker_9936bc1eabbb2be723ac0943d4ad1f5c = L.marker(
+                [34.0515, -118.2424],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_be4e200aec88c4528207f5addd3bd1b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85d1f43b5a79e95c4a89e8473031f193 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a3f3bff2422c90f85b542e03c2cf694 = $(`<div id="html_2a3f3bff2422c90f85b542e03c2cf694" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-10-16 21:10:00<br>             Location: 100 N  LOS ANGELES                  ST, Central             </div>`)[0];
+                popup_85d1f43b5a79e95c4a89e8473031f193.setContent(html_2a3f3bff2422c90f85b542e03c2cf694);
+            
+        
+
+        marker_9936bc1eabbb2be723ac0943d4ad1f5c.bindPopup(popup_85d1f43b5a79e95c4a89e8473031f193)
+        ;
+
+        
+    
+    
+                marker_9936bc1eabbb2be723ac0943d4ad1f5c.setIcon(icon_be4e200aec88c4528207f5addd3bd1b8);
+            
+    
+            var marker_a8f8d2eb1c3c680f6af21cdc9a63e699 = L.marker(
+                [34.0549, -118.2426],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_bd88f37cf5bec99ff13daf0141cc863e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_05c3133d98724aa0c8f07e91c9f2c9ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f168d29b724ada22debb11e882c02498 = $(`<div id="html_f168d29b724ada22debb11e882c02498" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-11-02 11:35:00<br>             Location: 200 W  TEMPLE                       ST, Central             </div>`)[0];
+                popup_05c3133d98724aa0c8f07e91c9f2c9ec.setContent(html_f168d29b724ada22debb11e882c02498);
+            
+        
+
+        marker_a8f8d2eb1c3c680f6af21cdc9a63e699.bindPopup(popup_05c3133d98724aa0c8f07e91c9f2c9ec)
+        ;
+
+        
+    
+    
+                marker_a8f8d2eb1c3c680f6af21cdc9a63e699.setIcon(icon_bd88f37cf5bec99ff13daf0141cc863e);
+            
+    
+            var marker_63ed5f5f7f62f94c6754e9a9ec36e7bd = L.marker(
+                [34.2729, -118.3909],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_50900fafb0f44897a6ae3418b0791664 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_217a12d91a0369e8ae37ba0d338a9b29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa379108d79fad886049001e61d42f46 = $(`<div id="html_aa379108d79fad886049001e61d42f46" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-11-25 14:00:00<br>             Location: 11700    FOOTHILL                     BL, Foothill             </div>`)[0];
+                popup_217a12d91a0369e8ae37ba0d338a9b29.setContent(html_aa379108d79fad886049001e61d42f46);
+            
+        
+
+        marker_63ed5f5f7f62f94c6754e9a9ec36e7bd.bindPopup(popup_217a12d91a0369e8ae37ba0d338a9b29)
+        ;
+
+        
+    
+    
+                marker_63ed5f5f7f62f94c6754e9a9ec36e7bd.setIcon(icon_50900fafb0f44897a6ae3418b0791664);
+            
+    
+            var marker_7b96f0b0b7ab614646a2a3338f1e53b9 = L.marker(
+                [34.0802, -118.1848],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_50fbd61022522a2d32deb66d61f2206a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00fdcb491f60e0362fb51368f99b4a6a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7071340db29269945a70581619ab4280 = $(`<div id="html_7071340db29269945a70581619ab4280" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2023-12-03 12:20:00<br>             Location: 2800 N  EASTERN                      AV, Hollenbeck             </div>`)[0];
+                popup_00fdcb491f60e0362fb51368f99b4a6a.setContent(html_7071340db29269945a70581619ab4280);
+            
+        
+
+        marker_7b96f0b0b7ab614646a2a3338f1e53b9.bindPopup(popup_00fdcb491f60e0362fb51368f99b4a6a)
+        ;
+
+        
+    
+    
+                marker_7b96f0b0b7ab614646a2a3338f1e53b9.setIcon(icon_50fbd61022522a2d32deb66d61f2206a);
+            
+    
+            var marker_38aa38a23df13324dd0a6c9f84d0f6bf = L.marker(
+                [33.9455, -118.4001],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_27e49948d0f9e847198400eaf5028dac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83aaddf2e1e3549e92185af789966f02 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14f8b098e543291c2c35b27474692091 = $(`<div id="html_14f8b098e543291c2c35b27474692091" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-01-23 16:45:00<br>             Location: 300    WORLD WAY, Pacific             </div>`)[0];
+                popup_83aaddf2e1e3549e92185af789966f02.setContent(html_14f8b098e543291c2c35b27474692091);
+            
+        
+
+        marker_38aa38a23df13324dd0a6c9f84d0f6bf.bindPopup(popup_83aaddf2e1e3549e92185af789966f02)
+        ;
+
+        
+    
+    
+                marker_38aa38a23df13324dd0a6c9f84d0f6bf.setIcon(icon_27e49948d0f9e847198400eaf5028dac);
+            
+    
+            var marker_ebb89d50a64a369ca96cbd0645750eae = L.marker(
+                [34.0477, -118.448],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_02741c9bfd6aeeb0955370a6a4f0d7f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d80bfec792bff3af1d2724481bc8e2e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94ab5f803c2055ef7a584f26e81ae839 = $(`<div id="html_94ab5f803c2055ef7a584f26e81ae839" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-02-05 17:30:00<br>             Location: 1600 S  BELOIT                       ST, West LA             </div>`)[0];
+                popup_d80bfec792bff3af1d2724481bc8e2e7.setContent(html_94ab5f803c2055ef7a584f26e81ae839);
+            
+        
+
+        marker_ebb89d50a64a369ca96cbd0645750eae.bindPopup(popup_d80bfec792bff3af1d2724481bc8e2e7)
+        ;
+
+        
+    
+    
+                marker_ebb89d50a64a369ca96cbd0645750eae.setIcon(icon_02741c9bfd6aeeb0955370a6a4f0d7f9);
+            
+    
+            var marker_c841242fbf0bffa4379e66e12c3df75c = L.marker(
+                [34.0549, -118.2426],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_0fc8d2ac945a1d337b77b6424a7d2ecf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_15a9750441d8f49450334d247be86bee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_440853d66f1805f68a345583a6fbd275 = $(`<div id="html_440853d66f1805f68a345583a6fbd275" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-02-07 13:15:00<br>             Location: 200 W  TEMPLE                       ST, Central             </div>`)[0];
+                popup_15a9750441d8f49450334d247be86bee.setContent(html_440853d66f1805f68a345583a6fbd275);
+            
+        
+
+        marker_c841242fbf0bffa4379e66e12c3df75c.bindPopup(popup_15a9750441d8f49450334d247be86bee)
+        ;
+
+        
+    
+    
+                marker_c841242fbf0bffa4379e66e12c3df75c.setIcon(icon_0fc8d2ac945a1d337b77b6424a7d2ecf);
+            
+    
+            var marker_166f60ecf3a3de6712918043972cf553 = L.marker(
+                [34.1505, -118.44],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_03c1fead4bc12c0e2e6074d88e930d8d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_005905c8735883c6f0037318f212ec56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09f8f67ee6bc5912937237a274b55edd = $(`<div id="html_09f8f67ee6bc5912937237a274b55edd" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-02-13 23:55:00<br>             Location: HAZELTINE                    AV, Van Nuys             </div>`)[0];
+                popup_005905c8735883c6f0037318f212ec56.setContent(html_09f8f67ee6bc5912937237a274b55edd);
+            
+        
+
+        marker_166f60ecf3a3de6712918043972cf553.bindPopup(popup_005905c8735883c6f0037318f212ec56)
+        ;
+
+        
+    
+    
+                marker_166f60ecf3a3de6712918043972cf553.setIcon(icon_03c1fead4bc12c0e2e6074d88e930d8d);
+            
+    
+            var marker_5b8cbfba0df784cc5cd17ec5e4aa24d9 = L.marker(
+                [33.998, -118.4108],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_a68aad345733decad36d2ac4d712d095 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3346aac37636be83f0de645bddf0cb75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd5deb3553741337085ab8c996fc81a0 = $(`<div id="html_fd5deb3553741337085ab8c996fc81a0" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-02-28 13:15:00<br>             Location: BRADDOCK, Pacific             </div>`)[0];
+                popup_3346aac37636be83f0de645bddf0cb75.setContent(html_fd5deb3553741337085ab8c996fc81a0);
+            
+        
+
+        marker_5b8cbfba0df784cc5cd17ec5e4aa24d9.bindPopup(popup_3346aac37636be83f0de645bddf0cb75)
+        ;
+
+        
+    
+    
+                marker_5b8cbfba0df784cc5cd17ec5e4aa24d9.setIcon(icon_a68aad345733decad36d2ac4d712d095);
+            
+    
+            var marker_1d6756cc2107ffa92bd1c619717d40b3 = L.marker(
+                [34.3209, -118.4364],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_e15a1ee777b81cf27dcb57eafdfaac5d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4848cf532dee024c13e4e239fdbe53bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_478b0aba61d60690ed52e9f1400010a3 = $(`<div id="html_478b0aba61d60690ed52e9f1400010a3" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-03-06 06:05:00<br>             Location: 13900    NURMI                        ST, Mission             </div>`)[0];
+                popup_4848cf532dee024c13e4e239fdbe53bf.setContent(html_478b0aba61d60690ed52e9f1400010a3);
+            
+        
+
+        marker_1d6756cc2107ffa92bd1c619717d40b3.bindPopup(popup_4848cf532dee024c13e4e239fdbe53bf)
+        ;
+
+        
+    
+    
+                marker_1d6756cc2107ffa92bd1c619717d40b3.setIcon(icon_e15a1ee777b81cf27dcb57eafdfaac5d);
+            
+    
+            var marker_3796f3fc58d5fc7c3ddf58d88c20bf77 = L.marker(
+                [34.2012, -118.4454],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_f2f0813eee55153185657c91f70d21fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85430314228c9af877bccfd39573c398 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b86ebd1dd6194367862c598d7d7d5ea7 = $(`<div id="html_b86ebd1dd6194367862c598d7d7d5ea7" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-03-12 21:00:00<br>             Location: SHERMAN                      WY, Van Nuys             </div>`)[0];
+                popup_85430314228c9af877bccfd39573c398.setContent(html_b86ebd1dd6194367862c598d7d7d5ea7);
+            
+        
+
+        marker_3796f3fc58d5fc7c3ddf58d88c20bf77.bindPopup(popup_85430314228c9af877bccfd39573c398)
+        ;
+
+        
+    
+    
+                marker_3796f3fc58d5fc7c3ddf58d88c20bf77.setIcon(icon_f2f0813eee55153185657c91f70d21fb);
+            
+    
+            var marker_97e20188b1339e99012d3712f9cc3f8b = L.marker(
+                [33.7567, -118.2895],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_0cfdb72295442c89981a6d8c144c6f4d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a1bff8d5237ba9edf03c9d2ebdc23d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e7eec52e2e38205d3b503fe4a4714c6 = $(`<div id="html_7e7eec52e2e38205d3b503fe4a4714c6" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-03-14 21:30:00<br>             Location: 2100    JOHN S GIBSON                BL, Harbor             </div>`)[0];
+                popup_4a1bff8d5237ba9edf03c9d2ebdc23d8.setContent(html_7e7eec52e2e38205d3b503fe4a4714c6);
+            
+        
+
+        marker_97e20188b1339e99012d3712f9cc3f8b.bindPopup(popup_4a1bff8d5237ba9edf03c9d2ebdc23d8)
+        ;
+
+        
+    
+    
+                marker_97e20188b1339e99012d3712f9cc3f8b.setIcon(icon_0cfdb72295442c89981a6d8c144c6f4d);
+            
+    
+            var marker_0ece41ebf135998ead2bf0573f138bbd = L.marker(
+                [34.167, -118.3759],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_2b3137a745ab9bc50dbd56c9027898e2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d22e06071391c7b33300a1d4400510dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b385196df6c80aee9ee03657655209fe = $(`<div id="html_b385196df6c80aee9ee03657655209fe" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-03-15 23:00:00<br>             Location: 5300    LANKERSHIM                   BL, N Hollywood             </div>`)[0];
+                popup_d22e06071391c7b33300a1d4400510dc.setContent(html_b385196df6c80aee9ee03657655209fe);
+            
+        
+
+        marker_0ece41ebf135998ead2bf0573f138bbd.bindPopup(popup_d22e06071391c7b33300a1d4400510dc)
+        ;
+
+        
+    
+    
+                marker_0ece41ebf135998ead2bf0573f138bbd.setIcon(icon_2b3137a745ab9bc50dbd56c9027898e2);
+            
+    
+            var marker_84a44aea397dee43de89996f7999e2d4 = L.marker(
+                [34.2427, -118.4481],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_667bf03979f432a005b93f818efb594b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_320b0e84a8deca39a59e3d5919147399 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e182fdde277fec3978146727acb012b = $(`<div id="html_4e182fdde277fec3978146727acb012b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-04-01 16:40:00<br>             Location: SYLMAR, Mission             </div>`)[0];
+                popup_320b0e84a8deca39a59e3d5919147399.setContent(html_4e182fdde277fec3978146727acb012b);
+            
+        
+
+        marker_84a44aea397dee43de89996f7999e2d4.bindPopup(popup_320b0e84a8deca39a59e3d5919147399)
+        ;
+
+        
+    
+    
+                marker_84a44aea397dee43de89996f7999e2d4.setIcon(icon_667bf03979f432a005b93f818efb594b);
+            
+    
+            var marker_633c577ccce7759d72bc906d7021bc2b = L.marker(
+                [34.0473, -118.2907],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_86704f378868c183c13f014ce4c4e543 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3429e977480f18954ef046bcad6287b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be6564d4880ba4d9046201ce98cf225f = $(`<div id="html_be6564d4880ba4d9046201ce98cf225f" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-04-06 14:53:00<br>             Location: MENLO                        AV, Olympic             </div>`)[0];
+                popup_3429e977480f18954ef046bcad6287b4.setContent(html_be6564d4880ba4d9046201ce98cf225f);
+            
+        
+
+        marker_633c577ccce7759d72bc906d7021bc2b.bindPopup(popup_3429e977480f18954ef046bcad6287b4)
+        ;
+
+        
+    
+    
+                marker_633c577ccce7759d72bc906d7021bc2b.setIcon(icon_86704f378868c183c13f014ce4c4e543);
+            
+    
+            var marker_7722e507c8a2ae28d3bca69071ece5d9 = L.marker(
+                [34.2048, -118.4312],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_76b294a752cad91b12c4877e52968527 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e57023cbbc68e2263eb52990d18e3a77 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40545abe0254be07bbb152b9a1457f29 = $(`<div id="html_40545abe0254be07bbb152b9a1457f29" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-05-02 17:50:00<br>             Location: 7400    WOODMAN                      AV, Van Nuys             </div>`)[0];
+                popup_e57023cbbc68e2263eb52990d18e3a77.setContent(html_40545abe0254be07bbb152b9a1457f29);
+            
+        
+
+        marker_7722e507c8a2ae28d3bca69071ece5d9.bindPopup(popup_e57023cbbc68e2263eb52990d18e3a77)
+        ;
+
+        
+    
+    
+                marker_7722e507c8a2ae28d3bca69071ece5d9.setIcon(icon_76b294a752cad91b12c4877e52968527);
+            
+    
+            var marker_7abb99ad93ab225ec081b6035f6e1d47 = L.marker(
+                [34.1974, -118.6015],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_3af6ce8f58286ea060982b090d285a92 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d5f9d4b7e414a97bfac0b00a4152c1a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d747f8c124297754b8569f302131bc1d = $(`<div id="html_d747f8c124297754b8569f302131bc1d" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-05-07 19:00:00<br>             Location: 21700    HART                         ST, Topanga             </div>`)[0];
+                popup_3d5f9d4b7e414a97bfac0b00a4152c1a.setContent(html_d747f8c124297754b8569f302131bc1d);
+            
+        
+
+        marker_7abb99ad93ab225ec081b6035f6e1d47.bindPopup(popup_3d5f9d4b7e414a97bfac0b00a4152c1a)
+        ;
+
+        
+    
+    
+                marker_7abb99ad93ab225ec081b6035f6e1d47.setIcon(icon_3af6ce8f58286ea060982b090d285a92);
+            
+    
+            var marker_ea5bbc15bb28059ede898dd47cc61bd1 = L.marker(
+                [34.2152, -118.4488],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_2168a105a130ecb62d9d64f673b4218e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ab1a345c04332adeb25a7580bbf2c1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14f71650faccdafaaf96782aa10f10bd = $(`<div id="html_14f71650faccdafaaf96782aa10f10bd" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-05-09 19:40:00<br>             Location: VAN NUYS, Mission             </div>`)[0];
+                popup_6ab1a345c04332adeb25a7580bbf2c1b.setContent(html_14f71650faccdafaaf96782aa10f10bd);
+            
+        
+
+        marker_ea5bbc15bb28059ede898dd47cc61bd1.bindPopup(popup_6ab1a345c04332adeb25a7580bbf2c1b)
+        ;
+
+        
+    
+    
+                marker_ea5bbc15bb28059ede898dd47cc61bd1.setIcon(icon_2168a105a130ecb62d9d64f673b4218e);
+            
+    
+            var marker_a0fceea65475223faec2adbcb4731348 = L.marker(
+                [34.0364, -118.2964],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_82b18b91f3f09b12f9bf6354fe5a461c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a3c05529305a5654f145d58d5485ee13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc896bbd01996d1862052d45876cb441 = $(`<div id="html_fc896bbd01996d1862052d45876cb441" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-05-17 16:30:00<br>             Location: BUDLONG, Southwest             </div>`)[0];
+                popup_a3c05529305a5654f145d58d5485ee13.setContent(html_fc896bbd01996d1862052d45876cb441);
+            
+        
+
+        marker_a0fceea65475223faec2adbcb4731348.bindPopup(popup_a3c05529305a5654f145d58d5485ee13)
+        ;
+
+        
+    
+    
+                marker_a0fceea65475223faec2adbcb4731348.setIcon(icon_82b18b91f3f09b12f9bf6354fe5a461c);
+            
+    
+            var marker_ec63868aa4af250d5fd9dea44cb12b15 = L.marker(
+                [34.2719, -118.4141],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_f0268146a18553ea475b24e0b4142615 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db253eff3fd142af83466185158dba58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8bedc0cae74ca3253caa7511ba8ec89b = $(`<div id="html_8bedc0cae74ca3253caa7511ba8ec89b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-05-25 10:30:00<br>             Location: DE FOE                       AV, Foothill             </div>`)[0];
+                popup_db253eff3fd142af83466185158dba58.setContent(html_8bedc0cae74ca3253caa7511ba8ec89b);
+            
+        
+
+        marker_ec63868aa4af250d5fd9dea44cb12b15.bindPopup(popup_db253eff3fd142af83466185158dba58)
+        ;
+
+        
+    
+    
+                marker_ec63868aa4af250d5fd9dea44cb12b15.setIcon(icon_f0268146a18553ea475b24e0b4142615);
+            
+    
+            var marker_4fdfba24ec7981cf6cef8c34107f7ffb = L.marker(
+                [34.0584, -118.2331],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_8272bca7b6418979f6e6504d2fe89e15 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03ab2d0ea974ffd8e5f80f907f62056d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_51fc1799e3aed387c6b56dfebac7d02b = $(`<div id="html_51fc1799e3aed387c6b56dfebac7d02b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-06-25 14:30:00<br>             Location: 400    BAUCHET                      ST, Central             </div>`)[0];
+                popup_03ab2d0ea974ffd8e5f80f907f62056d.setContent(html_51fc1799e3aed387c6b56dfebac7d02b);
+            
+        
+
+        marker_4fdfba24ec7981cf6cef8c34107f7ffb.bindPopup(popup_03ab2d0ea974ffd8e5f80f907f62056d)
+        ;
+
+        
+    
+    
+                marker_4fdfba24ec7981cf6cef8c34107f7ffb.setIcon(icon_8272bca7b6418979f6e6504d2fe89e15);
+            
+    
+            var marker_b28140eb972186410fabe25b14116adc = L.marker(
+                [34.0183, -118.3556],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_ff1fd2826ee013217b6f2555647ed25e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_96749c6a26cc9608a05d9d3e68080f21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_205ad35722f8dd9671714dcc2962591b = $(`<div id="html_205ad35722f8dd9671714dcc2962591b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-06-25 20:40:00<br>             Location: COLISEUM, Southwest             </div>`)[0];
+                popup_96749c6a26cc9608a05d9d3e68080f21.setContent(html_205ad35722f8dd9671714dcc2962591b);
+            
+        
+
+        marker_b28140eb972186410fabe25b14116adc.bindPopup(popup_96749c6a26cc9608a05d9d3e68080f21)
+        ;
+
+        
+    
+    
+                marker_b28140eb972186410fabe25b14116adc.setIcon(icon_ff1fd2826ee013217b6f2555647ed25e);
+            
+    
+            var marker_97e45bf316fb4d2fe034cef002ef7101 = L.marker(
+                [33.7958, -118.2975],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_adcf3dbabc9102362240f42178ba0fbc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_116b96dc466429ae8f80463b35c6edc8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a27baa0fb780fbc55743b4c108e0490c = $(`<div id="html_a27baa0fb780fbc55743b4c108e0490c" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-07-01 17:00:00<br>             Location: 25200    NORMANDIE                    AV, Harbor             </div>`)[0];
+                popup_116b96dc466429ae8f80463b35c6edc8.setContent(html_a27baa0fb780fbc55743b4c108e0490c);
+            
+        
+
+        marker_97e45bf316fb4d2fe034cef002ef7101.bindPopup(popup_116b96dc466429ae8f80463b35c6edc8)
+        ;
+
+        
+    
+    
+                marker_97e45bf316fb4d2fe034cef002ef7101.setIcon(icon_adcf3dbabc9102362240f42178ba0fbc);
+            
+    
+            var marker_bcb064371462d7cfb4a8725b59bc40b9 = L.marker(
+                [34.098, -118.3416],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_e403bd8a10276fd1a335d47ffac98de1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_88848ab457e8e163f61e0387e3b4a42d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_477df6de7af52c4157a660cdf18bc271 = $(`<div id="html_477df6de7af52c4157a660cdf18bc271" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-07-02 18:40:00<br>             Location: 7000 W  SUNSET                       BL, Hollywood             </div>`)[0];
+                popup_88848ab457e8e163f61e0387e3b4a42d.setContent(html_477df6de7af52c4157a660cdf18bc271);
+            
+        
+
+        marker_bcb064371462d7cfb4a8725b59bc40b9.bindPopup(popup_88848ab457e8e163f61e0387e3b4a42d)
+        ;
+
+        
+    
+    
+                marker_bcb064371462d7cfb4a8725b59bc40b9.setIcon(icon_e403bd8a10276fd1a335d47ffac98de1);
+            
+    
+            var marker_2bcb5eabe7c660f7e4a03ae601fa4f84 = L.marker(
+                [33.9596, -118.4476],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_15a15a2c76afe69c49af0869296801c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ee2ea2e8ab6eeb3a5a6e6830a0d7ff5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b7a0a746177495b2ce30c02fa77db8c = $(`<div id="html_9b7a0a746177495b2ce30c02fa77db8c" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-07-17 13:10:00<br>             Location: CULVER, Pacific             </div>`)[0];
+                popup_ee2ea2e8ab6eeb3a5a6e6830a0d7ff5f.setContent(html_9b7a0a746177495b2ce30c02fa77db8c);
+            
+        
+
+        marker_2bcb5eabe7c660f7e4a03ae601fa4f84.bindPopup(popup_ee2ea2e8ab6eeb3a5a6e6830a0d7ff5f)
+        ;
+
+        
+    
+    
+                marker_2bcb5eabe7c660f7e4a03ae601fa4f84.setIcon(icon_15a15a2c76afe69c49af0869296801c2);
+            
+    
+            var marker_2ac3b446af528941e5928cad2bf96d6f = L.marker(
+                [34.1837, -118.4465],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_3ce447c3bd96da898c4c5f81eecc2a55 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ff3ff869d4103365ce797b220df2c76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3099076dbe2b1c3a61a55c86f45a83f = $(`<div id="html_d3099076dbe2b1c3a61a55c86f45a83f" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-07-31 11:30:00<br>             Location: 6200    SYLMAR                       AV, Van Nuys             </div>`)[0];
+                popup_7ff3ff869d4103365ce797b220df2c76.setContent(html_d3099076dbe2b1c3a61a55c86f45a83f);
+            
+        
+
+        marker_2ac3b446af528941e5928cad2bf96d6f.bindPopup(popup_7ff3ff869d4103365ce797b220df2c76)
+        ;
+
+        
+    
+    
+                marker_2ac3b446af528941e5928cad2bf96d6f.setIcon(icon_3ce447c3bd96da898c4c5f81eecc2a55);
+            
+    
+            var marker_ee9bd6e7b9b058f0268e05927e64d5c2 = L.marker(
+                [34.039, -118.3458],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_f92c6bf34a9a6dce6f71236c894de089 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_801910e6ac8453ddac3f5367a4793eb9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b19718ae008bb2a7b0b93ad583bb3be5 = $(`<div id="html_b19718ae008bb2a7b0b93ad583bb3be5" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-08-08 15:30:00<br>             Location: 2000 S  LONGWOOD                     AV, Wilshire             </div>`)[0];
+                popup_801910e6ac8453ddac3f5367a4793eb9.setContent(html_b19718ae008bb2a7b0b93ad583bb3be5);
+            
+        
+
+        marker_ee9bd6e7b9b058f0268e05927e64d5c2.bindPopup(popup_801910e6ac8453ddac3f5367a4793eb9)
+        ;
+
+        
+    
+    
+                marker_ee9bd6e7b9b058f0268e05927e64d5c2.setIcon(icon_f92c6bf34a9a6dce6f71236c894de089);
+            
+    
+            var marker_7af2811166e58dd67cbde9e1bbe76003 = L.marker(
+                [34.0534, -118.2409],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_e27aaa73b7abbc40fadf624fe59390ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47bd2092ee20d1a80387252ce52f6a5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_444294ceec7e2ee014a82464a6d7796b = $(`<div id="html_444294ceec7e2ee014a82464a6d7796b" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-08-13 11:00:00<br>             Location: 200 E  TEMPLE                       ST, Central             </div>`)[0];
+                popup_47bd2092ee20d1a80387252ce52f6a5c.setContent(html_444294ceec7e2ee014a82464a6d7796b);
+            
+        
+
+        marker_7af2811166e58dd67cbde9e1bbe76003.bindPopup(popup_47bd2092ee20d1a80387252ce52f6a5c)
+        ;
+
+        
+    
+    
+                marker_7af2811166e58dd67cbde9e1bbe76003.setIcon(icon_e27aaa73b7abbc40fadf624fe59390ce);
+            
+    
+            var marker_92d038135a8db00fc7869e02f49b626c = L.marker(
+                [34.167, -118.3759],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_4306a422d50e916135c14fd66e922a06 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c326f2e316f89d2f0de5c993305d338 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b3e0bad451583c16a173ab3b9244484 = $(`<div id="html_4b3e0bad451583c16a173ab3b9244484" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-08-14 23:15:00<br>             Location: 5300    LANKERSHIM                   BL, N Hollywood             </div>`)[0];
+                popup_9c326f2e316f89d2f0de5c993305d338.setContent(html_4b3e0bad451583c16a173ab3b9244484);
+            
+        
+
+        marker_92d038135a8db00fc7869e02f49b626c.bindPopup(popup_9c326f2e316f89d2f0de5c993305d338)
+        ;
+
+        
+    
+    
+                marker_92d038135a8db00fc7869e02f49b626c.setIcon(icon_4306a422d50e916135c14fd66e922a06);
+            
+    
+            var marker_cee67befbf319603dfe770b59387258b = L.marker(
+                [34.0488, -118.2518],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_cbe465fa083446699e678628e126b2b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f740226ff1d82b69dd440bd27c2a789 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_844740e76816c8c156c78ce7fe490ec3 = $(`<div id="html_844740e76816c8c156c78ce7fe490ec3" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-08-19 19:45:00<br>             Location: 500 S  HILL                         ST, Central             </div>`)[0];
+                popup_8f740226ff1d82b69dd440bd27c2a789.setContent(html_844740e76816c8c156c78ce7fe490ec3);
+            
+        
+
+        marker_cee67befbf319603dfe770b59387258b.bindPopup(popup_8f740226ff1d82b69dd440bd27c2a789)
+        ;
+
+        
+    
+    
+                marker_cee67befbf319603dfe770b59387258b.setIcon(icon_cbe465fa083446699e678628e126b2b4);
+            
+    
+            var marker_4d124e79209b095bf182be9d6383662e = L.marker(
+                [33.942, -118.4095],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_c3d16c2b3009789bad6c5a4758be00ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e98b0fe411b850591a413a22b8d8f2ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19a5839e54810168f904394df35a77ba = $(`<div id="html_19a5839e54810168f904394df35a77ba" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-08-24 12:40:00<br>             Location: 300    WORLD WAY                    WY, Pacific             </div>`)[0];
+                popup_e98b0fe411b850591a413a22b8d8f2ff.setContent(html_19a5839e54810168f904394df35a77ba);
+            
+        
+
+        marker_4d124e79209b095bf182be9d6383662e.bindPopup(popup_e98b0fe411b850591a413a22b8d8f2ff)
+        ;
+
+        
+    
+    
+                marker_4d124e79209b095bf182be9d6383662e.setIcon(icon_c3d16c2b3009789bad6c5a4758be00ab);
+            
+    
+            var marker_0580ee224ecb154b530c3c75e208cf8b = L.marker(
+                [34.1516, -118.6219],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_b210a978c666e31b15f75d61f6fa88c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7e8d7b37b7fcaaac6a9f76a74ad6b904 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_699344f6c3dc2c3496ce10b34ece7f7e = $(`<div id="html_699344f6c3dc2c3496ce10b34ece7f7e" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-08-28 07:15:00<br>             Location: 22700    IA                           LN, Topanga             </div>`)[0];
+                popup_7e8d7b37b7fcaaac6a9f76a74ad6b904.setContent(html_699344f6c3dc2c3496ce10b34ece7f7e);
+            
+        
+
+        marker_0580ee224ecb154b530c3c75e208cf8b.bindPopup(popup_7e8d7b37b7fcaaac6a9f76a74ad6b904)
+        ;
+
+        
+    
+    
+                marker_0580ee224ecb154b530c3c75e208cf8b.setIcon(icon_b210a978c666e31b15f75d61f6fa88c1);
+            
+    
+            var marker_34caab41230e1466cd4df3b209d6e641 = L.marker(
+                [34.0491, -118.2854],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_b5c41a5f2da798d8b65d003fa2866aee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c8e2d9859cc32eb68ebb4fc6dc5fec83 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6619082b3a99b6c473a00ca9622cbccc = $(`<div id="html_6619082b3a99b6c473a00ca9622cbccc" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-08-30 18:45:00<br>             Location: 1200    ARAPAHOE                     ST, Olympic             </div>`)[0];
+                popup_c8e2d9859cc32eb68ebb4fc6dc5fec83.setContent(html_6619082b3a99b6c473a00ca9622cbccc);
+            
+        
+
+        marker_34caab41230e1466cd4df3b209d6e641.bindPopup(popup_c8e2d9859cc32eb68ebb4fc6dc5fec83)
+        ;
+
+        
+    
+    
+                marker_34caab41230e1466cd4df3b209d6e641.setIcon(icon_b5c41a5f2da798d8b65d003fa2866aee);
+            
+    
+            var marker_61e13915622d98e9a9ff2b8d25e5843b = L.marker(
+                [33.9708, -118.2783],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_261054466adf3b8102f3ad6c3a8e3cf8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9a0e0d35b2a6a5d07f77f4ddc993014b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b83757f52ac138774ce61cdcd4792f0 = $(`<div id="html_9b83757f52ac138774ce61cdcd4792f0" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-09-09 18:00:00<br>             Location: 7600 S  BROADWAY, 77th Street             </div>`)[0];
+                popup_9a0e0d35b2a6a5d07f77f4ddc993014b.setContent(html_9b83757f52ac138774ce61cdcd4792f0);
+            
+        
+
+        marker_61e13915622d98e9a9ff2b8d25e5843b.bindPopup(popup_9a0e0d35b2a6a5d07f77f4ddc993014b)
+        ;
+
+        
+    
+    
+                marker_61e13915622d98e9a9ff2b8d25e5843b.setIcon(icon_261054466adf3b8102f3ad6c3a8e3cf8);
+            
+    
+            var marker_c98d596dfa9c4ff226b3f50009f7806a = L.marker(
+                [34.1837, -118.4422],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_cbd38d5b6961663123be9d35e293cc60 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_90febbc0244ad6b930ea3f760a887daa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bdd25eb153015d416e7c26576f73bf39 = $(`<div id="html_bdd25eb153015d416e7c26576f73bf39" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-10-22 09:15:00<br>             Location: 14400    ERWIN                        ST, Van Nuys             </div>`)[0];
+                popup_90febbc0244ad6b930ea3f760a887daa.setContent(html_bdd25eb153015d416e7c26576f73bf39);
+            
+        
+
+        marker_c98d596dfa9c4ff226b3f50009f7806a.bindPopup(popup_90febbc0244ad6b930ea3f760a887daa)
+        ;
+
+        
+    
+    
+                marker_c98d596dfa9c4ff226b3f50009f7806a.setIcon(icon_cbd38d5b6961663123be9d35e293cc60);
+            
+    
+            var marker_6946447e862a03b3ff60dd17be5cc03d = L.marker(
+                [34.2101, -118.5975],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_15cf1e57da0b69b887d16ef66b8cff04 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_70ae2d0c5e26a0c696ba4b98a7ac3e32 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca8cdf9a804339a9292ddfe8180f2b8f = $(`<div id="html_ca8cdf9a804339a9292ddfe8180f2b8f" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-10-24 20:40:00<br>             Location: CANOGA, Topanga             </div>`)[0];
+                popup_70ae2d0c5e26a0c696ba4b98a7ac3e32.setContent(html_ca8cdf9a804339a9292ddfe8180f2b8f);
+            
+        
+
+        marker_6946447e862a03b3ff60dd17be5cc03d.bindPopup(popup_70ae2d0c5e26a0c696ba4b98a7ac3e32)
+        ;
+
+        
+    
+    
+                marker_6946447e862a03b3ff60dd17be5cc03d.setIcon(icon_15cf1e57da0b69b887d16ef66b8cff04);
+            
+    
+            var marker_89ec4a87af7213707c4f92668bcc6b83 = L.marker(
+                [33.9523, -118.3906],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_39c6c77e6fb8e1580c9afea3d51fea2d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6716f550dd741bcd648c76eb526112a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9c75cf53841555b97f4c3218e3c4011 = $(`<div id="html_a9c75cf53841555b97f4c3218e3c4011" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-11-01 09:40:00<br>             Location: 300    WORLD                        WY, Pacific             </div>`)[0];
+                popup_6716f550dd741bcd648c76eb526112a1.setContent(html_a9c75cf53841555b97f4c3218e3c4011);
+            
+        
+
+        marker_89ec4a87af7213707c4f92668bcc6b83.bindPopup(popup_6716f550dd741bcd648c76eb526112a1)
+        ;
+
+        
+    
+    
+                marker_89ec4a87af7213707c4f92668bcc6b83.setIcon(icon_39c6c77e6fb8e1580c9afea3d51fea2d);
+            
+    
+            var marker_52f1d494882dea3ab40664763204f6f0 = L.marker(
+                [34.0555, -118.2656],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_fd2ae9bc050a1aa33aa1b064126ba669 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_76ae5119a6fe7b091339112c9f21e912 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c8568092ec16ef921167bd8be61adfcf = $(`<div id="html_c8568092ec16ef921167bd8be61adfcf" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-11-18 12:45:00<br>             Location: 600    WITMER                       ST, Rampart             </div>`)[0];
+                popup_76ae5119a6fe7b091339112c9f21e912.setContent(html_c8568092ec16ef921167bd8be61adfcf);
+            
+        
+
+        marker_52f1d494882dea3ab40664763204f6f0.bindPopup(popup_76ae5119a6fe7b091339112c9f21e912)
+        ;
+
+        
+    
+    
+                marker_52f1d494882dea3ab40664763204f6f0.setIcon(icon_fd2ae9bc050a1aa33aa1b064126ba669);
+            
+    
+            var marker_2fba86a4aba06ca1696739d1482a02cd = L.marker(
+                [34.0446, -118.245],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_5d1d7e463f83901689272c820a34c0e5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc17ba1b3b08292ad0c3618bb561f7f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2206f8b8e139fb2ef188e87a9fe01b1e = $(`<div id="html_2206f8b8e139fb2ef188e87a9fe01b1e" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-11-18 14:15:00<br>             Location: 5TH                          ST, Central             </div>`)[0];
+                popup_dc17ba1b3b08292ad0c3618bb561f7f3.setContent(html_2206f8b8e139fb2ef188e87a9fe01b1e);
+            
+        
+
+        marker_2fba86a4aba06ca1696739d1482a02cd.bindPopup(popup_dc17ba1b3b08292ad0c3618bb561f7f3)
+        ;
+
+        
+    
+    
+                marker_2fba86a4aba06ca1696739d1482a02cd.setIcon(icon_5d1d7e463f83901689272c820a34c0e5);
+            
+    
+            var marker_3dda7c0c36882dc03b4d89199161789d = L.marker(
+                [33.9455, -118.4001],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_9311025a16cd1faae2bcd160cef04eec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_690fa2475a07d2017fa51ea3d3c213ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b18a74ecd862ecc3d63c963a275a7f4a = $(`<div id="html_b18a74ecd862ecc3d63c963a275a7f4a" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-11-19 11:15:00<br>             Location: 300    WORLD WAY, Pacific             </div>`)[0];
+                popup_690fa2475a07d2017fa51ea3d3c213ee.setContent(html_b18a74ecd862ecc3d63c963a275a7f4a);
+            
+        
+
+        marker_3dda7c0c36882dc03b4d89199161789d.bindPopup(popup_690fa2475a07d2017fa51ea3d3c213ee)
+        ;
+
+        
+    
+    
+                marker_3dda7c0c36882dc03b4d89199161789d.setIcon(icon_9311025a16cd1faae2bcd160cef04eec);
+            
+    
+            var marker_5f4a1b736a8b45c0c448147c693729c5 = L.marker(
+                [33.7798, -118.2657],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_edeaaf605fbf02b22650afe7ec95ecd1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd638ee2b0c2200a3496a3cad989a3d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afca1b2af1d083978cea61ae963eb98c = $(`<div id="html_afca1b2af1d083978cea61ae963eb98c" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2024-12-20 21:00:00<br>             Location: ANAHEIM, Harbor             </div>`)[0];
+                popup_cd638ee2b0c2200a3496a3cad989a3d4.setContent(html_afca1b2af1d083978cea61ae963eb98c);
+            
+        
+
+        marker_5f4a1b736a8b45c0c448147c693729c5.bindPopup(popup_cd638ee2b0c2200a3496a3cad989a3d4)
+        ;
+
+        
+    
+    
+                marker_5f4a1b736a8b45c0c448147c693729c5.setIcon(icon_edeaaf605fbf02b22650afe7ec95ecd1);
+            
+    
+            var marker_8b5a10c5756c16856f60f73ad7f26f0d = L.marker(
+                [33.9892, -118.2849],
+                {
+}
+            ).addTo(marker_cluster_37c1b197261ca3b1ae049d3817cbbedf);
+        
+    
+            var icon_4818d4ee88ef71d63083432be7195cd9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b0b88ac0b23d5f7bf1d6ea7215556eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e459584cf4380cfa57e4ee8330870e9e = $(`<div id="html_e459584cf4380cfa57e4ee8330870e9e" style="width: 100.0%; height: 100.0%;">             Crime: Federal Offenses<br>             Date: 2025-01-29 18:00:00<br>             Location: SLAUSON, 77th Street             </div>`)[0];
+                popup_5b0b88ac0b23d5f7bf1d6ea7215556eb.setContent(html_e459584cf4380cfa57e4ee8330870e9e);
+            
+        
+
+        marker_8b5a10c5756c16856f60f73ad7f26f0d.bindPopup(popup_5b0b88ac0b23d5f7bf1d6ea7215556eb)
+        ;
+
+        
+    
+    
+                marker_8b5a10c5756c16856f60f73ad7f26f0d.setIcon(icon_4818d4ee88ef71d63083432be7195cd9);
+            
+    
+            marker_cluster_37c1b197261ca3b1ae049d3817cbbedf.addTo(map_f6a1ab0376cb4371dfbec12e8f262ed2);
+        
+</script>
+</html>
